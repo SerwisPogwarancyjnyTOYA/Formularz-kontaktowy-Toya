@@ -6,7 +6,7 @@ window.PGW_CONFIG = {
   recipientEmail: 'serwispogwarancyjnytoya@gmail.com',
   // Adres /exec wdrożonego Google Apps Script (scripts/pgw-wysylka-formularza.gs).
   // Pusty = przycisk wysyłki ukryty, zostaje tylko kopiowanie treści.
-  mailEndpoint: '',
+  mailEndpoint: 'https://script.google.com/macros/s/AKfycbw_Zpsy7xVLn9taLLQd5y-xbuge5GPI440K4DUrbwSMyRiLldYpSXKuCeX5hZdbQ4RV/exec',
   storageMode: 'drive',
   releaseChannel: 'stable-v82',
   cachePolicy: 'no-store',
