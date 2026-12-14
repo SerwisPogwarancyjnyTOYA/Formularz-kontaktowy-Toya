@@ -677,7 +677,7 @@
       counts.set(brand, (counts.get(brand) || 0) + 1);
     }
     state.brandSummary = [...counts.entries()].sort((a,b) => b[1] - a[1] || a[0].localeCompare(b[0], 'pl'));
-    const buttons = [['all', 'Wszystkie marki', state.devices.length], ...state.brandSummary];
+    const buttons = [['all', 'Wszystkie marki', state.devices.length], ...state.brandSummary.map(([brand, count]) => [brand, brand, count])];
     els.brandFilter.innerHTML = buttons.map(([value, label, count]) => {
       const active = state.activeBrand === value;
       const logo = brandFilterLogo(value, label);
@@ -1398,8 +1398,8 @@
     const contexts = {
       1: ['Wybierz urządzenie', 'Wpisz model urządzenia albo fragment nazwy. Jeśli nie znajdziesz modelu, możesz opisać część ręcznie.'],
       2: ['Wybierz lub opisz część', 'Sprawdź rysunek PDF. Jeśli lista części nie jest dostępna, wpisz numer pozycji z rysunku albo krótki opis.'],
-      3: ['Uzupełnij dane', 'Podaj dane kontaktowe. Faktura i wysyłka są opcjonalne. Nic nie jest wysyłane automatycznie.'],
-      4: ['Skopiuj gotowy mail', 'Na końcu otrzymasz gotowy temat i treść do wysłania na service@yato.pl.']
+      3: ['Uzupełnij dane', 'Podaj dane kontaktowe. Faktura i wysyłka są opcjonalne. Nic nie zostanie wysłane, dopóki sam tego nie zatwierdzisz w ostatnim kroku.'],
+      4: ['Wyślij zapytanie', 'Sprawdź treść i wyślij ją przyciskiem albo skopiuj i wyślij ze swojej poczty na adres serwisu.']
     };
     const [title, body] = contexts[state.step] || contexts[1];
     els.contextTitle.textContent = title;
@@ -1636,7 +1636,7 @@
     const warnings = totalDevices > 1 && f.serialNumber ? '\nUwaga: numer seryjny wpisano w formularzu jako informację ogólną. Jeśli dotyczy konkretnego urządzenia, proszę potwierdzić to z klientem.\n' : '';
 
     const body = `Dzień dobry,\n\n${intro}${serialLine}${warnings}\n${sections.join('\n\n---\n\n')}\n\nProszę o potwierdzenie możliwości zamówienia, wycenę oraz informację o dalszych krokach.\n\nDane kontaktowe:\n${f.contactName || '[uzupełnij imię/nazwę kontaktową]'}\nEmail: ${f.contactEmail || '-'}\nTelefon: ${f.contactPhone || '-'}\n\n${invoiceMailBlock(f)}\n\n${shippingMailBlock(f)}\n\nUwagi:\n${f.notes || '-'}\n\nPozdrawiam`;
-    els.mailTo.value = CONFIG.recipientEmail || 'service@yato.pl';
+    els.mailTo.value = CONFIG.recipientEmail || 'serwispogwarancyjnytoya@gmail.com';
     els.mailSubject.value = subject;
     els.mailBody.value = body;
     if (els.draftMailPreview) els.draftMailPreview.value = body;
@@ -2516,9 +2516,6 @@ Telefon dla kuriera: ${f.shipPhone || '-'}`;
     try { await navigator.clipboard.writeText(text); els.copyStatus.textContent = ok; }
     catch(e) { els.copyStatus.textContent = 'Nie udało się skopiować automatycznie — zaznacz tekst ręcznie.'; }
   }
-})();
-
-
   function drawingSelectionScore(drawing) {
     if (!drawing) return 0;
     const partCount = (state.partsByDrawing && state.partsByDrawing.get(String(drawing.id)) || []).length;
@@ -2533,3 +2530,4 @@ Telefon dla kuriera: ${f.shipPhone || '-'}`;
     if (/(^|[ _-])(p|q)([ _.-]|$)/.test(text) || text.includes(' yeng') || text.includes(' eng')) score -= 100000;
     return score;
   }
+})();

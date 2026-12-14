@@ -31,12 +31,12 @@
       <div>
         <p class="eyebrow">Formularz zapytania o części</p>
         <h1>Znajdź urządzenie, wybierz część i przygotuj zapytanie do serwisu.</h1>
-        <p class="lead">Najpierw wybierz urządzenie i potrzebne części. Potem uzupełnij dane kontaktowe. Na końcu otrzymasz gotową treść maila do <strong>service@yato.pl</strong>.</p>
+        <p class="lead">Najpierw wybierz urządzenie i potrzebne części. Potem uzupełnij dane kontaktowe. Na końcu wyślesz zapytanie do serwisu jednym kliknięciem albo skopiujesz gotową treść maila.</p>
         <div class="hero-guide" aria-label="Jak działa formularz">
           <span>1. Wybierz model</span>
           <span>2. Sprawdź rysunek</span>
           <span>3. Dodaj części</span>
-          <span>4. Skopiuj mail</span>
+          <span>4. Wyślij zapytanie</span>
         </div>
       </div>
     </section>
@@ -199,13 +199,19 @@
           <div class="stage-head">
             <span class="stage-number">4</span>
             <div>
-              <h2>Gotowy mail do skopiowania</h2>
-              <p>Skopiuj temat i treść, a następnie wyślij wiadomość na <strong>service@yato.pl</strong>.</p>
+              <h2>Sprawdź i wyślij zapytanie</h2>
+              <p>Sprawdź treść poniżej. Możesz wysłać ją od razu przyciskiem albo skopiować i wysłać ze swojej poczty na <strong>serwispogwarancyjnytoya@gmail.com</strong>.</p>
             </div>
           </div>
           <div class="final-checklist" id="finalChecklist"></div>
+          <div class="send-card" id="sendCard" hidden>
+            <label class="check"><input type="checkbox" id="sendConsent" /> <span>Zgadzam się na przetwarzanie podanych danych przez Serwis Pogwarancyjny TOYA w celu odpowiedzi na to zapytanie.</span></label>
+            <input type="text" id="sendHp" name="website" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true" />
+            <button class="primary send-button" id="sendMail" type="button" disabled>Wyślij zapytanie do serwisu</button>
+            <div class="send-status" id="sendStatus" aria-live="polite"></div>
+          </div>
           <div class="mail-card">
-            <label>Adresat<input id="mailTo" readonly value="service@yato.pl" /></label>
+            <label>Adresat<input id="mailTo" readonly value="serwispogwarancyjnytoya@gmail.com" /></label>
             <label>Temat<input id="mailSubject" readonly /></label>
             <label>Treść<textarea id="mailBody" rows="18" readonly></textarea></label>
             <div class="mail-actions">
@@ -234,7 +240,7 @@
             <li id="pDrawing">Rysunek PDF załaduje się automatycznie</li>
             <li id="pParts">Dodaj części do zapytania</li>
             <li id="pData">Uzupełnij dane</li>
-            <li id="pMail">Skopiuj mail</li>
+            <li id="pMail">Wyślij zapytanie</li>
           </ol>
         </div>
 
@@ -279,6 +285,7 @@
 
   <script src="config.js"></script>
   <script src="app.js"></script>
+  <script src="mail-send.js"></script>
   <script src="i18n.js"></script>
 </body>
 </html>
