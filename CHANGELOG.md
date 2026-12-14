@@ -1,3 +1,9 @@
+## 20261214-v87-listy-ze-zdjec
+- Listy części ma wszystkie 1411 urządzeń. Dodano części opisane w PDF-ach tylko na zdjęciach (termosy i dozownik YATO GASTRO, `data/parts-photo-labels-v87.json`). Nazwy nadano wg tego, na co wskazuje strzałka.
+- Rozpoznawanie kolejnych nagłówków tabel (NR CZĘŚCI, EN/PL, UNI/INU): YT-3609, YT-82175, YT-82273.
+- Przyjmowane są też listy z jedną częścią (YG-09226, YG-09227).
+
+
 ## 20261214-v86-uzupelnienia-list-czesci
 - Listy części ma teraz 1400 z 1411 urządzeń (w v85: 1374). Lepsze czytanie tabel bez linii siatki: dodatkowe kolumny z kodami fabrycznymi, pozycja i indeks w jednej linii, polskie nazwy pod nagłówkiem „MATERIAL”.
 - Mniej pozycji bez nazwy (z 2474 do 1235 przed filtrem) i mniej sklejonych nazw PL+EN.

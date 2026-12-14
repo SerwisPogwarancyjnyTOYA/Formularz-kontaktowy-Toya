@@ -1,0 +1,9 @@
+{
+  "_opis": "Części opisane w PDF-ach tylko na zdjęciach (strzałka + indeks, bez tabeli). Indeksy przepisane ze zdjęć; nazwy nadane wg tego, na co wskazuje strzałka. Wpinane przez scripts/pgw-merge-pdf-parts.py.",
+  "YG-09230": [["ZUG-000212", "KRANIK", "TAP"], ["ZG09230-01", "USZCZELKA POKRYWY", "LID GASKET"]],
+  "YG-09231": [["ZUG-000212", "KRANIK", "TAP"], ["ZG09231-01", "USZCZELKA POKRYWY", "LID GASKET"]],
+  "YG-09233": [["ZUG-000212", "KRANIK", "TAP"], ["ZG09233-01", "USZCZELKA POKRYWY", "LID GASKET"]],
+  "YG-09249": [["ZG0924901", "KRANIK", "TAP"], ["ZG0924902", "ZATRZASK POKRYWY", "LID LATCH"]],
+  "YG-09250": [["ZG0925001", "USZCZELKA POKRYWY", "LID GASKET"]],
+  "YG-07001": [["ZG0700101", "KRANIK", "TAP"], ["ZG0700102", "PODSTAWA", "STAND"], ["ZG0700103", "ZBIORNIK", "CONTAINER"], ["ZG0700104", "UCHWYT BOCZNY ZBIORNIKA", "CONTAINER SIDE HANDLE"]]
+}

@@ -96,7 +96,7 @@ def main():
             stats["skip_already_has_parts"] += 1
             continue
         rows = [x for x in r["parts"] if good_row(x)]
-        if len(rows) < 2:
+        if len(rows) < 1:
             stats["skip_too_few_rows"] += 1
             skipped.append((idx, r.get("fileName") or did, f"tylko {len(rows)} poprawnych wierszy"))
             continue
@@ -145,6 +145,22 @@ def main():
             dev["displayTitle"] = f"{idx} — {name}"
             dev["headerSource"] = SOURCE
 
+    # części opisane tylko na zdjęciach w PDF (data/parts-photo-labels-v87.json)
+    photo_path = os.path.join(ROOT, "data", "parts-photo-labels-v87.json")
+    if os.path.exists(photo_path):
+        with open(photo_path, encoding="utf-8") as f:
+            photo = {k: v for k, v in json.load(f).items() if not k.startswith("_")}
+        for idx, items in photo.items():
+            drw = next((d for d in drawings if d["deviceIndex"] == idx and d.get("driveFileId") and d["id"] not in have_drawing), None)
+            if not drw or drw["id"] in out:
+                continue
+            out[drw["id"]] = {"d": idx, "t": "", "r": [["", sap, pl, en, ""] for sap, pl, en in items]}
+            drw["partCount"] = len(items)
+            drw["partsStatus"] = "pdf-photo-labels-v87"
+            if idx in dev_by_idx:
+                dev_by_idx[idx]["hasPartsList"] = True
+            stats["photo_label_devices"] += 1
+            stats["parts"] += len(items)
     stats["devices_renamed"] = len(renamed)
     stats["title_index_mismatch"] = len(mismatch)
     jsave("parts-pdf-v85.json", out, compact=True)

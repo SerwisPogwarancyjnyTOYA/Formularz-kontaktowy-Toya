@@ -105,7 +105,8 @@
     "pageCount": 2,
     "fixReason": "roboczy PDF był pustą kartą z komunikatem, a oficjalny PDF ma okładkę i obrazkowy rysunek części; części wymagają ręcznego dopisania/OCR, ale rysunek publikacyjny jest poprawny",
     "replacesBadDriveFileId": "1AgCUq6jJnBGZu0kFWo0WO2CtGsG97rtC",
-    "partCount": 0
+    "partCount": 2,
+    "partsStatus": "pdf-photo-labels-v87"
   },
   {
     "id": "local-v80-YT-85485-OFFICIAL-SCALONE",
@@ -16821,7 +16822,7 @@
     "id": "drive-1RoA1vkcsuQhFtubjBp0yFPyeD-Re92DP-YT-3609",
     "deviceIndex": "YT-3609",
     "brand": "YATO",
-    "title": "YT-3609",
+    "title": "YT-3609 - NITOWNICA DŹWIGNIOWA 3,2- 6,4MM",
     "type": "pdf",
     "fileName": "Czesci_zamienne_YT-3609.pdf",
     "mimeType": "application/pdf",
@@ -16839,7 +16840,8 @@
     "modelsInPdf": [
       "YT-3609"
     ],
-    "partCount": 0
+    "partCount": 26,
+    "partsStatus": "pdf-extract-v85-drive"
   },
   {
     "id": "drive-1ijuSdTe_D9SdlDaeFjJfIMFkDr6Sl5U9-YT-36091",
@@ -20050,7 +20052,7 @@
     "modelsInPdf": [
       "YT-82158"
     ],
-    "partCount": 69,
+    "partCount": 100,
     "partsStatus": "pdf-extract-v85-drive"
   },
   {
@@ -20275,7 +20277,7 @@
     "modelsInPdf": [
       "YT-82168"
     ],
-    "partCount": 70,
+    "partCount": 113,
     "partsStatus": "pdf-extract-v85-drive"
   },
   {
@@ -20300,7 +20302,7 @@
     "modelsInPdf": [
       "YT-82171"
     ],
-    "partCount": 81,
+    "partCount": 151,
     "partsStatus": "pdf-extract-v85-drive"
   },
   {
@@ -20430,7 +20432,7 @@
     "id": "drive-1Jsl1kcyY2MOGHFLjZ7Z0EmVjmIAj4s91-YT-82175",
     "deviceIndex": "YT-82175",
     "brand": "YATO",
-    "title": "YT-82175",
+    "title": "YT-82175 - UKOŚNICA Z TARCZĄ 305MM 1800W Z LASEREM",
     "type": "pdf",
     "fileName": "Czesci_zamienne_YT-82175.pdf",
     "mimeType": "application/pdf",
@@ -20448,7 +20450,8 @@
     "modelsInPdf": [
       "YT-82175"
     ],
-    "partCount": 0
+    "partCount": 175,
+    "partsStatus": "pdf-extract-v85-drive"
   },
   {
     "id": "drive-1uSWON2ikIiWlfAC6tD9b09SmQU4YPsKf-YT-82176",
@@ -20522,7 +20525,7 @@
     "modelsInPdf": [
       "YT-82185"
     ],
-    "partCount": 70,
+    "partCount": 96,
     "partsStatus": "pdf-extract-v85-drive"
   },
   {
@@ -21279,7 +21282,7 @@
     "id": "drive-1rNNl3LQGL9PJ5R3eNBIYH9jKZcAzT0-d-YT-82273",
     "deviceIndex": "YT-82273",
     "brand": "YATO",
-    "title": "YT-82273",
+    "title": "YT-82273 - WYRZYNARKA NISKOWIBRACYJNA 600W Z SYSTEMEM WYDMUCHU WIÓRÓW",
     "type": "pdf",
     "fileName": "Czesci_zamienne_YT-82273.pdf",
     "mimeType": "application/pdf",
@@ -21297,7 +21300,8 @@
     "modelsInPdf": [
       "YT-82273"
     ],
-    "partCount": 0
+    "partCount": 105,
+    "partsStatus": "pdf-extract-v85-drive"
   },
   {
     "id": "drive-1B1h69IB7vV3HRtV0In-3JzJssalQEjPV-YT-82274",
@@ -24396,7 +24400,7 @@
     "modelsInPdf": [
       "YT-82817"
     ],
-    "partCount": 134,
+    "partCount": 135,
     "partsStatus": "pdf-extract-v85-drive"
   },
   {
@@ -25591,7 +25595,7 @@
     "modelsInPdf": [
       "YT-82894"
     ],
-    "partCount": 38,
+    "partCount": 57,
     "partsStatus": "pdf-extract-v85-drive"
   },
   {
@@ -25616,7 +25620,7 @@
     "modelsInPdf": [
       "YT-82895"
     ],
-    "partCount": 36,
+    "partCount": 55,
     "partsStatus": "pdf-extract-v85-drive"
   },
   {
@@ -29070,7 +29074,7 @@
     "modelsInPdf": [
       "YT-85716"
     ],
-    "partCount": 68,
+    "partCount": 72,
     "partsStatus": "pdf-extract-v85-drive"
   },
   {
@@ -33045,7 +33049,7 @@
     "modelsInPdf": [
       "YG-05040"
     ],
-    "partCount": 70,
+    "partCount": 80,
     "partsStatus": "pdf-extract-v85-drive"
   },
   {
@@ -34770,7 +34774,8 @@
     "modelsInPdf": [
       "YG-07001"
     ],
-    "partCount": 0
+    "partCount": 4,
+    "partsStatus": "pdf-photo-labels-v87"
   },
   {
     "id": "drive-14TTnJtWUDY2Hae7y2h__JduEWMI3gfhC-YG-09000",
@@ -35401,7 +35406,7 @@
     "id": "drive-1OGWaSFzC6Xx59P1NeQq0TfeRQVqxUvYv-YG-09226",
     "deviceIndex": "YG-09226",
     "brand": "YATO GASTRO",
-    "title": "YG-09226",
+    "title": "YG-09226 - PLASTIKOWY TERMOS TRANSPORTOWY 30L",
     "type": "pdf",
     "fileName": "Czesci_zamienne_YG-09226.pdf",
     "mimeType": "application/pdf",
@@ -35419,13 +35424,14 @@
     "modelsInPdf": [
       "YG-09226"
     ],
-    "partCount": 0
+    "partCount": 1,
+    "partsStatus": "pdf-extract-v85-drive"
   },
   {
     "id": "drive-1dOFvQAvhlDYnTIAiQu1F6FmExhvmCQUJ-YG-09227",
     "deviceIndex": "YG-09227",
     "brand": "YATO GASTRO",
-    "title": "YG-09227",
+    "title": "YG-09227 - PLASTIKOWY TERMOS TRANSPORTOWY 48L",
     "type": "pdf",
     "fileName": "Czesci_zamienne_YG-09227.pdf",
     "mimeType": "application/pdf",
@@ -35443,7 +35449,8 @@
     "modelsInPdf": [
       "YG-09227"
     ],
-    "partCount": 0
+    "partCount": 1,
+    "partsStatus": "pdf-extract-v85-drive"
   },
   {
     "id": "drive-1kzrz3wkKcvk_Z3buSsM6Yudk3TKcW3iJ-YG-09230",
@@ -35491,7 +35498,8 @@
     "modelsInPdf": [
       "YG-09231"
     ],
-    "partCount": 0
+    "partCount": 2,
+    "partsStatus": "pdf-photo-labels-v87"
   },
   {
     "id": "drive-1Sjt1bfhZiU7nth24F0bRh4_XLEfTYg93-YG-09233",
@@ -35515,7 +35523,8 @@
     "modelsInPdf": [
       "YG-09233"
     ],
-    "partCount": 0
+    "partCount": 2,
+    "partsStatus": "pdf-photo-labels-v87"
   },
   {
     "id": "drive-1YC3txMWvhA4rs_ugZ70NhXhMI0a5kMlF-YG-09249",
@@ -35539,7 +35548,8 @@
     "modelsInPdf": [
       "YG-09249"
     ],
-    "partCount": 0
+    "partCount": 2,
+    "partsStatus": "pdf-photo-labels-v87"
   },
   {
     "id": "drive-1ZrCsAtSG2HAhnNjQ-pgI8VM5903X5wBV-YG-09250",
@@ -35563,7 +35573,8 @@
     "modelsInPdf": [
       "YG-09250"
     ],
-    "partCount": 0
+    "partCount": 1,
+    "partsStatus": "pdf-photo-labels-v87"
   },
   {
     "id": "drive-16XUEP2pF_iuVzNtyO0bk0p0HkCF2bfty-YG-09303",

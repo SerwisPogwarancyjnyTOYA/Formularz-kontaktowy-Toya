@@ -68,11 +68,11 @@ def header_map(cells):
 
 
 HEAD_KEYS = [
-    ("sapun", re.compile(r"^(NR )?SAP ?UN\.?$", re.I)),
-    ("sap", re.compile(r"^(NR )?SAP$|^IN[DS]EKS$|^INDEX$|^ITEM NO\.?$|^KOD$", re.I)),
+    ("sapun", re.compile(r"^(NR )?SAP ?UN\.?$|^UNI$|^INU$", re.I)),
+    ("sap", re.compile(r"^(NR )?SAP$|^IN[DS]EKS$|^INDEX$|^ITEM NO\.?$|^KOD$|^NR CZ[EĘ][SŚ]CI$", re.I)),
     ("pos", re.compile(r"^(NO|LP|POZ|POS|NR)\.?$", re.I)),
-    ("en", re.compile(r"^(PART NAME|NAME|IN ENGLISH|DESCRIPTION|ENGLISH)$", re.I)),
-    ("pl", re.compile(r"^(NAZWA|OPIS|NAZWA CZĘŚCI)$", re.I)),
+    ("en", re.compile(r"^(PART NAME|NAME|IN ENGLISH|DESCRIPTION|ENGLISH|EN)$", re.I)),
+    ("pl", re.compile(r"^(NAZWA|OPIS|NAZWA CZĘŚCI|PL)$", re.I)),
 ]
 POS_SAP = re.compile(r"^(\d{1,3}[A-Z]?(?:[-,]\d{1,3})*)\s+([A-Z]{1,3}-?[0-9][0-9A-Z\-./]{3,})$")
 # kolumny pamiętane między stronami: tabela ciągnie się na kolejnej stronie bez nagłówka
