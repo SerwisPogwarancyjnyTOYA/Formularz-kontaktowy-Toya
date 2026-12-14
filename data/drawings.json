@@ -2565,7 +2565,7 @@
     "id": "drive-1Tie2PNeQSfDNL44ymrVTpHSTX9ibE9Bn-67034",
     "deviceIndex": "67034",
     "brand": "LUND",
-    "title": "67034",
+    "title": "67034 - LAMPA OWADOBÓJCZA UV-A 41W",
     "type": "pdf",
     "fileName": "Czesci_zamienne_67034.pdf",
     "mimeType": "application/pdf",
@@ -2740,7 +2740,7 @@
     "id": "drive-1dVIGzYk4NPHLfogE4yIMQNAYo839Fxm7-67113",
     "deviceIndex": "67113",
     "brand": "LUND",
-    "title": "67113",
+    "title": "67113 - ODKURZACZ PIONOWY 600W, 18KPA",
     "type": "pdf",
     "fileName": "Czesci_zamienne_67113.pdf",
     "mimeType": "application/pdf",
@@ -2758,7 +2758,8 @@
     "modelsInPdf": [
       "67113"
     ],
-    "partCount": 0
+    "partCount": 46,
+    "partsStatus": "pdf-extract-v85-drive"
   },
   {
     "id": "drive-1kziacb43TsXzvpQWXUwY8wE0HP2JSFK5-67120",
@@ -4674,7 +4675,7 @@
     "modelsInPdf": [
       "67860"
     ],
-    "partCount": 85,
+    "partCount": 114,
     "partsStatus": "pdf-extract-v85-drive"
   },
   {
@@ -6256,7 +6257,7 @@
     "id": "drive-1hOBE2GdZ33LWxb_IttabsGNWqCns6OIf-73410",
     "deviceIndex": "73410",
     "brand": "LUND",
-    "title": "73410",
+    "title": "73410 - LUTOWNICA GAZOWA",
     "type": "pdf",
     "fileName": "Czesci_zamienne_73410.pdf",
     "mimeType": "application/pdf",
@@ -6274,7 +6275,8 @@
     "modelsInPdf": [
       "73410"
     ],
-    "partCount": 0
+    "partCount": 26,
+    "partsStatus": "pdf-extract-v85-drive"
   },
   {
     "id": "drive-1TFoxwXQmqin82NfXfztTUdX33TuIIusg-73420",
@@ -6555,7 +6557,7 @@
     "id": "drive-1FOvabGctbkX0dP3-2CdkA4zINFfYfuy2-75674",
     "deviceIndex": "75674",
     "brand": "FALA",
-    "title": "75674",
+    "title": "75674 - BATERIA ZLEWOZMYWAKOWA ŚCIENNA Z ELASTYCZNĄ WYLEWKĄ FLEXIBLE GREEN",
     "type": "pdf",
     "fileName": "Czesci_zamienne_75674.pdf",
     "mimeType": "application/pdf",
@@ -7623,7 +7625,7 @@
     "modelsInPdf": [
       "75827"
     ],
-    "partCount": 11,
+    "partCount": 7,
     "partsStatus": "pdf-extract-v85-drive"
   },
   {
@@ -8598,7 +8600,7 @@
     "modelsInPdf": [
       "77990"
     ],
-    "partCount": 70,
+    "partCount": 83,
     "partsStatus": "pdf-extract-v85-drive"
   },
   {
@@ -10123,7 +10125,7 @@
     "modelsInPdf": [
       "79049"
     ],
-    "partCount": 62,
+    "partCount": 84,
     "partsStatus": "pdf-extract-v85-drive"
   },
   {
@@ -10173,7 +10175,7 @@
     "modelsInPdf": [
       "79054"
     ],
-    "partCount": 67,
+    "partCount": 116,
     "partsStatus": "pdf-extract-v85-drive"
   },
   {
@@ -10748,7 +10750,7 @@
     "modelsInPdf": [
       "79141"
     ],
-    "partCount": 55,
+    "partCount": 58,
     "partsStatus": "pdf-extract-v85-drive"
   },
   {
@@ -11005,7 +11007,7 @@
     "id": "drive-1giLuN7cH1zWQMhct_-GkTBHIag3--sdQ-79254",
     "deviceIndex": "79254",
     "brand": "STHOR",
-    "title": "79254",
+    "title": "79254 - PILARKA 1200W 160MM",
     "type": "pdf",
     "fileName": "Czesci_zamienne_79254.pdf",
     "mimeType": "application/pdf",
@@ -12298,7 +12300,7 @@
     "modelsInPdf": [
       "79725"
     ],
-    "partCount": 66,
+    "partCount": 75,
     "partsStatus": "pdf-extract-v85-drive"
   },
   {
@@ -12323,7 +12325,7 @@
     "modelsInPdf": [
       "79734"
     ],
-    "partCount": 66,
+    "partCount": 105,
     "partsStatus": "pdf-extract-v85-drive"
   },
   {
@@ -13223,7 +13225,7 @@
     "modelsInPdf": [
       "80220"
     ],
-    "partCount": 51,
+    "partCount": 74,
     "partsStatus": "pdf-extract-v85-drive"
   },
   {
@@ -13455,7 +13457,7 @@
     "id": "drive-18qdLxx3FgPmtcSzF_w5QZ7-g4WhEiQTA-81110",
     "deviceIndex": "81110",
     "brand": "YATO",
-    "title": "81110",
+    "title": "81110 - KLUCZ PNEUMATYCZNY UDAROWY 1/2'' 340NM",
     "type": "pdf",
     "fileName": "Czesci_zamienne_81110.pdf",
     "mimeType": "application/pdf",
@@ -14165,7 +14167,7 @@
     "id": "drive-1wgFrbX4F4o_yr3V-zM3i3n0dGsi5mqU0-YT-05856",
     "deviceIndex": "YT-05856",
     "brand": "YATO",
-    "title": "YT-05856",
+    "title": "YT-05856 - PRZECINARKA DO NAKRĘTEK 18V (KORPUS)",
     "type": "pdf",
     "fileName": "Czesci_zamienne_YT-05856.pdf",
     "mimeType": "application/pdf",
@@ -14342,7 +14344,7 @@
     "id": "drive-10obSeu9r60nnPFQHZ053-5V8c5j-yZRe-YT-07069",
     "deviceIndex": "YT-07069",
     "brand": "YATO",
-    "title": "YT-07069",
+    "title": "YT-07069 - TOWOTNICA / SMAROWNICA PNEUMATYCZNA 45L",
     "type": "pdf",
     "fileName": "Czesci_zamienne_YT-07069.pdf",
     "mimeType": "application/pdf",
@@ -14385,7 +14387,7 @@
     "modelsInPdf": [
       "YT-07190"
     ],
-    "partCount": 26,
+    "partCount": 49,
     "partsStatus": "pdf-extract-v85-drive"
   },
   {
@@ -14492,7 +14494,7 @@
     "id": "drive-1TGrxLUfouCz19-nRZXrrnCSfm3bS8HvF-YT-0756",
     "deviceIndex": "YT-0756",
     "brand": "YATO",
-    "title": "YT-0756",
+    "title": "YT-0756 - KLUCZ DYNAMOMETRYCZNY Z PRZEDŁUŻKĄ 1'', 300-1500 NM",
     "type": "pdf",
     "fileName": "Czesci_zamienne_YT-0756.pdf",
     "mimeType": "application/pdf",
@@ -14510,13 +14512,14 @@
     "modelsInPdf": [
       "YT-0756"
     ],
-    "partCount": 0
+    "partCount": 36,
+    "partsStatus": "pdf-extract-v85-drive"
   },
   {
     "id": "drive-10u9CsjiZwbB6tvj9OoYcJbukEAOo6OZY-YT-0762",
     "deviceIndex": "YT-0762",
     "brand": "YATO",
-    "title": "YT-0762",
+    "title": "YT-0762 - ELEKTRONICZNY KLUCZ DYNANOMETR. 1/2\"",
     "type": "pdf",
     "fileName": "Czesci_zamienne_YT-0762.pdf",
     "mimeType": "application/pdf",
@@ -15034,7 +15037,7 @@
     "modelsInPdf": [
       "YT-09224"
     ],
-    "partCount": 42,
+    "partCount": 93,
     "partsStatus": "pdf-extract-v85-drive"
   },
   {
@@ -15734,7 +15737,7 @@
     "modelsInPdf": [
       "YT-0980"
     ],
-    "partCount": 31,
+    "partCount": 37,
     "partsStatus": "pdf-extract-v85-drive"
   },
   {
@@ -16034,7 +16037,7 @@
     "modelsInPdf": [
       "YT-17008"
     ],
-    "partCount": 34,
+    "partCount": 45,
     "partsStatus": "pdf-extract-v85-drive"
   },
   {
@@ -16059,7 +16062,7 @@
     "modelsInPdf": [
       "YT-17009"
     ],
-    "partCount": 34,
+    "partCount": 45,
     "partsStatus": "pdf-extract-v85-drive"
   },
   {
@@ -17877,7 +17880,7 @@
     "id": "drive-1Pbs4PEAu5pnm-UtrWwcn7Di0JmdvU6Y3-YT-79951",
     "deviceIndex": "YT-79951",
     "brand": "YATO",
-    "title": "YT-79951",
+    "title": "YT-79951 - ŁUPARKA DO DREWNA",
     "type": "pdf",
     "fileName": "Czesci_zamienne_YT-79951.pdf",
     "mimeType": "application/pdf",
@@ -17895,7 +17898,8 @@
     "modelsInPdf": [
       "YT-79951"
     ],
-    "partCount": 0
+    "partCount": 116,
+    "partsStatus": "pdf-extract-v85-drive"
   },
   {
     "id": "drive-1b_rq3w4GCqZnSbWrNJ8sK4GeA6CFc17d-YT-79955",
@@ -17919,7 +17923,7 @@
     "modelsInPdf": [
       "YT-79955"
     ],
-    "partCount": 60,
+    "partCount": 88,
     "partsStatus": "pdf-extract-v85-drive"
   },
   {
@@ -18044,7 +18048,7 @@
     "modelsInPdf": [
       "YT-81956"
     ],
-    "partCount": 59,
+    "partCount": 64,
     "partsStatus": "pdf-extract-v85-drive"
   },
   {
@@ -18594,7 +18598,7 @@
     "modelsInPdf": [
       "YT-82050"
     ],
-    "partCount": 42,
+    "partCount": 41,
     "partsStatus": "pdf-extract-v85-drive"
   },
   {
@@ -18669,7 +18673,7 @@
     "modelsInPdf": [
       "YT-820502"
     ],
-    "partCount": 15,
+    "partCount": 81,
     "partsStatus": "pdf-extract-v85-drive"
   },
   {
@@ -18726,7 +18730,7 @@
     "id": "drive-1lxHpSK9Wk17BmeOeo-qLbxYGSCyEBv_z-YT-82060",
     "deviceIndex": "YT-82060",
     "brand": "YATO",
-    "title": "YT-82060",
+    "title": "YT-82060 - WIERTARKO WKRETARKA SIECIOWA 13MM;40NM",
     "type": "pdf",
     "fileName": "Czesci_zamienne_YT-82060.pdf",
     "mimeType": "application/pdf",
@@ -18744,7 +18748,8 @@
     "modelsInPdf": [
       "YT-82060"
     ],
-    "partCount": 0
+    "partCount": 12,
+    "partsStatus": "pdf-extract-v85-drive"
   },
   {
     "id": "drive-1ExFAqEh7PDGJEWoYYDOiKCOv-pEnIKjp-YT-82070",
@@ -18870,7 +18875,7 @@
     "modelsInPdf": [
       "YT-82080"
     ],
-    "partCount": 49,
+    "partCount": 34,
     "partsStatus": "pdf-extract-v85-drive"
   },
   {
@@ -19045,7 +19050,7 @@
     "modelsInPdf": [
       "YT-82099"
     ],
-    "partCount": 41,
+    "partCount": 59,
     "partsStatus": "pdf-extract-v85-drive"
   },
   {
@@ -19220,7 +19225,7 @@
     "modelsInPdf": [
       "YT-82105"
     ],
-    "partCount": 48,
+    "partCount": 53,
     "partsStatus": "pdf-extract-v85-drive"
   },
   {
@@ -19470,7 +19475,7 @@
     "modelsInPdf": [
       "YT-82122"
     ],
-    "partCount": 94,
+    "partCount": 115,
     "partsStatus": "pdf-extract-v85-drive"
   },
   {
@@ -19720,7 +19725,7 @@
     "modelsInPdf": [
       "YT-82134"
     ],
-    "partCount": 70,
+    "partCount": 95,
     "partsStatus": "pdf-extract-v85-drive"
   },
   {
@@ -19770,7 +19775,7 @@
     "modelsInPdf": [
       "YT-82138"
     ],
-    "partCount": 128,
+    "partCount": 177,
     "partsStatus": "pdf-extract-v85-drive"
   },
   {
@@ -19820,7 +19825,7 @@
     "modelsInPdf": [
       "YT-82144"
     ],
-    "partCount": 70,
+    "partCount": 17,
     "partsStatus": "pdf-extract-v85-drive"
   },
   {
@@ -20045,7 +20050,7 @@
     "modelsInPdf": [
       "YT-82158"
     ],
-    "partCount": 100,
+    "partCount": 69,
     "partsStatus": "pdf-extract-v85-drive"
   },
   {
@@ -20270,7 +20275,7 @@
     "modelsInPdf": [
       "YT-82168"
     ],
-    "partCount": 113,
+    "partCount": 70,
     "partsStatus": "pdf-extract-v85-drive"
   },
   {
@@ -20295,7 +20300,7 @@
     "modelsInPdf": [
       "YT-82171"
     ],
-    "partCount": 151,
+    "partCount": 81,
     "partsStatus": "pdf-extract-v85-drive"
   },
   {
@@ -20517,14 +20522,14 @@
     "modelsInPdf": [
       "YT-82185"
     ],
-    "partCount": 96,
+    "partCount": 70,
     "partsStatus": "pdf-extract-v85-drive"
   },
   {
     "id": "drive-1mFaztOeqORQ0l_sPwA_h9avFpXY-Tc3J-YT-82190",
     "deviceIndex": "YT-82190",
     "brand": "YATO",
-    "title": "YT-82190",
+    "title": "YT-82190 - NÓŻ TERMICZNY DO STYROPIANU, PCV, PP",
     "type": "pdf",
     "fileName": "Czesci_zamienne_YT-82190.pdf",
     "mimeType": "application/pdf",
@@ -20542,7 +20547,8 @@
     "modelsInPdf": [
       "YT-82190"
     ],
-    "partCount": 0
+    "partCount": 20,
+    "partsStatus": "pdf-extract-v85-drive"
   },
   {
     "id": "drive-1UzqURBNCTPDoqSNZsr5hmC5nT90LaNN6-YT-821901",
@@ -21141,7 +21147,7 @@
     "modelsInPdf": [
       "YT-82240"
     ],
-    "partCount": 72,
+    "partCount": 31,
     "partsStatus": "pdf-extract-v85-drive"
   },
   {
@@ -21166,7 +21172,7 @@
     "modelsInPdf": [
       "YT-82242"
     ],
-    "partCount": 80,
+    "partCount": 73,
     "partsStatus": "pdf-extract-v85-drive"
   },
   {
@@ -21522,7 +21528,7 @@
     "id": "drive-1usdCmG9pv9Q_8x9YMXtw3oRDv17NOyVw-YT-82294",
     "deviceIndex": "YT-82294",
     "brand": "YATO",
-    "title": "YT-82294",
+    "title": "YT-82294 - OPALARKA 2000W 450- 600C 2 BIEGI",
     "type": "pdf",
     "fileName": "Czesci_zamienne_YT-82294.pdf",
     "mimeType": "application/pdf",
@@ -21540,13 +21546,14 @@
     "modelsInPdf": [
       "YT-82294"
     ],
-    "partCount": 0
+    "partCount": 29,
+    "partsStatus": "pdf-extract-v85-drive"
   },
   {
     "id": "drive-1vP1bSys5JcEOSIfYAixPwtBE1hnnlaTD-YT-82295",
     "deviceIndex": "YT-82295",
     "brand": "YATO",
-    "title": "YT-82295",
+    "title": "YT-82295 - OPALARKA 2000W 50- 600C 3 BIEGI",
     "type": "pdf",
     "fileName": "Czesci_zamienne_YT-82295.pdf",
     "mimeType": "application/pdf",
@@ -21564,13 +21571,14 @@
     "modelsInPdf": [
       "YT-82295"
     ],
-    "partCount": 0
+    "partCount": 29,
+    "partsStatus": "pdf-extract-v85-drive"
   },
   {
     "id": "drive-10xf-uES1WWgDD23oxClSIwHsl5oIlsg_-YT-82296",
     "deviceIndex": "YT-82296",
     "brand": "YATO",
-    "title": "YT-82296",
+    "title": "YT-82296 - OPALARKA 1600W 50- 650C 2 BIEGI REG.TEMP LCD+PAMIĘĆ USTAWIEŃ",
     "type": "pdf",
     "fileName": "Czesci_zamienne_YT-82296.pdf",
     "mimeType": "application/pdf",
@@ -21588,7 +21596,8 @@
     "modelsInPdf": [
       "YT-82296"
     ],
-    "partCount": 0
+    "partCount": 34,
+    "partsStatus": "pdf-extract-v85-drive"
   },
   {
     "id": "drive-1UuVCLCwFHKzvt_iWqUvwz60YUTum_Xbl-YT-82297",
@@ -22271,7 +22280,7 @@
     "id": "drive-1qq4HdFemgKQ5-wLQDT89K7G0MFZQh34R-YT-82553",
     "deviceIndex": "YT-82553",
     "brand": "YATO",
-    "title": "YT-82553",
+    "title": "YT-82553 - PISTOLET MALARSKI 600W PRZEPŁYW 1L/MIN",
     "type": "pdf",
     "fileName": "Czesci_zamienne_YT-82553.pdf",
     "mimeType": "application/pdf",
@@ -22289,7 +22298,8 @@
     "modelsInPdf": [
       "YT-82553"
     ],
-    "partCount": 0
+    "partCount": 49,
+    "partsStatus": "pdf-extract-v85-drive"
   },
   {
     "id": "drive-1asooiVMoym68aGslvcUTdpJhATGjp_zV-YT-82560",
@@ -23820,7 +23830,7 @@
     "id": "drive-1JDZkybXOz07x6e_ABtGNAcCFJ6vp1S3V-YT-828066",
     "deviceIndex": "YT-828066",
     "brand": "YATO",
-    "title": "YT-828066",
+    "title": "YT-828066 - KLUCZ UDAROWY 18V 1/2\" 1000 NM (BL; 4AH)",
     "type": "pdf",
     "fileName": "Czesci_zamienne_YT-828066.pdf",
     "mimeType": "application/pdf",
@@ -23838,13 +23848,14 @@
     "modelsInPdf": [
       "YT-828066"
     ],
-    "partCount": 0
+    "partCount": 38,
+    "partsStatus": "pdf-extract-v85-drive"
   },
   {
     "id": "drive-1qeTiT8BT8jdaWAZzpaW8H5U-dMI3srTw-YT-828067",
     "deviceIndex": "YT-828067",
     "brand": "YATO",
-    "title": "YT-828067",
+    "title": "YT-828067 - KLUCZ UDAROWY 18V 1/2\" 1000 NM(BL;2X4AH)",
     "type": "pdf",
     "fileName": "Czesci_zamienne_YT-828067.pdf",
     "mimeType": "application/pdf",
@@ -23862,13 +23873,14 @@
     "modelsInPdf": [
       "YT-828067"
     ],
-    "partCount": 0
+    "partCount": 38,
+    "partsStatus": "pdf-extract-v85-drive"
   },
   {
     "id": "drive-1SUWfQ_fsupP1B69O9FmI0EtCv3a4Ym8l-YT-828068",
     "deviceIndex": "YT-828068",
     "brand": "YATO",
-    "title": "YT-828068",
+    "title": "YT-828068 - KLUCZ UDAROWY 18V 1/2\" 1000 NM (BL; BODY)",
     "type": "pdf",
     "fileName": "Czesci_zamienne_YT-828068.pdf",
     "mimeType": "application/pdf",
@@ -23886,7 +23898,8 @@
     "modelsInPdf": [
       "YT-828068"
     ],
-    "partCount": 0
+    "partCount": 37,
+    "partsStatus": "pdf-extract-v85-drive"
   },
   {
     "id": "drive-14jkq5b6ZNM7nePDpRO4GXVyKziYvEOYQ-YT-828071",
@@ -24383,7 +24396,7 @@
     "modelsInPdf": [
       "YT-82817"
     ],
-    "partCount": 135,
+    "partCount": 134,
     "partsStatus": "pdf-extract-v85-drive"
   },
   {
@@ -25335,7 +25348,7 @@
     "id": "drive-1k8fNQNL1_WNUEfIGqvsX33G7TqQ0napQ-YT-82854",
     "deviceIndex": "YT-82854",
     "brand": "YATO",
-    "title": "YT-82854",
+    "title": "YT-82854 - PISTOLET DO KLEJU 18V CZAS ROZGRZEWANIA 15 SEKUND NA KLEJ 11MM",
     "type": "pdf",
     "fileName": "Czesci_zamienne_YT-82854.pdf",
     "mimeType": "application/pdf",
@@ -25353,7 +25366,8 @@
     "modelsInPdf": [
       "YT-82854"
     ],
-    "partCount": 0
+    "partCount": 31,
+    "partsStatus": "pdf-extract-v85-drive"
   },
   {
     "id": "drive-1K-9aZ83FrCFkKjsFz1bEqEX4MiX3n52I-YT-82855",
@@ -25427,7 +25441,7 @@
     "modelsInPdf": [
       "YT-82880"
     ],
-    "partCount": 43,
+    "partCount": 42,
     "partsStatus": "pdf-extract-v85-drive"
   },
   {
@@ -25452,7 +25466,7 @@
     "modelsInPdf": [
       "YT-82881"
     ],
-    "partCount": 43,
+    "partCount": 42,
     "partsStatus": "pdf-extract-v85-drive"
   },
   {
@@ -25577,7 +25591,7 @@
     "modelsInPdf": [
       "YT-82894"
     ],
-    "partCount": 57,
+    "partCount": 38,
     "partsStatus": "pdf-extract-v85-drive"
   },
   {
@@ -25602,7 +25616,7 @@
     "modelsInPdf": [
       "YT-82895"
     ],
-    "partCount": 55,
+    "partCount": 36,
     "partsStatus": "pdf-extract-v85-drive"
   },
   {
@@ -26577,7 +26591,7 @@
     "modelsInPdf": [
       "YT-84901"
     ],
-    "partCount": 176,
+    "partCount": 169,
     "partsStatus": "pdf-extract-v85-drive"
   },
   {
@@ -27412,7 +27426,7 @@
     "id": "drive-157GQvBuatJURFLYJOIpPEq9S26TtX1up-YT-852370",
     "deviceIndex": "YT-852370",
     "brand": "YATO",
-    "title": "YT-852370",
+    "title": "YT-852370 - ROZDRABNIACZ ELEKTRYCZNY 2500W",
     "type": "pdf",
     "fileName": "Czesci_zamienne_YT-852370.pdf",
     "mimeType": "application/pdf",
@@ -27430,7 +27444,8 @@
     "modelsInPdf": [
       "YT-852370"
     ],
-    "partCount": 0
+    "partCount": 72,
+    "partsStatus": "pdf-extract-v85-drive"
   },
   {
     "id": "drive-1auPSAuiSC_gKsK3MH4eCtbzxz3QUga0_-YT-85271",
@@ -27579,7 +27594,7 @@
     "modelsInPdf": [
       "YT-85301"
     ],
-    "partCount": 51,
+    "partCount": 33,
     "partsStatus": "pdf-extract-v85-drive"
   },
   {
@@ -27629,7 +27644,7 @@
     "modelsInPdf": [
       "YT-85333"
     ],
-    "partCount": 31,
+    "partCount": 20,
     "partsStatus": "pdf-extract-v85-drive"
   },
   {
@@ -28079,7 +28094,7 @@
     "modelsInPdf": [
       "YT-85440"
     ],
-    "partCount": 174,
+    "partCount": 173,
     "partsStatus": "pdf-extract-v85-drive"
   },
   {
@@ -28553,7 +28568,7 @@
     "modelsInPdf": [
       "YT-85552"
     ],
-    "partCount": 21,
+    "partCount": 300,
     "partsStatus": "pdf-extract-v85-drive"
   },
   {
@@ -28628,7 +28643,7 @@
     "modelsInPdf": [
       "YT-85570"
     ],
-    "partCount": 70,
+    "partCount": 75,
     "partsStatus": "pdf-extract-v85-drive"
   },
   {
@@ -28703,7 +28718,7 @@
     "modelsInPdf": [
       "YT-85591"
     ],
-    "partCount": 69,
+    "partCount": 119,
     "partsStatus": "pdf-extract-v85-drive"
   },
   {
@@ -28728,7 +28743,7 @@
     "modelsInPdf": [
       "YT-85592"
     ],
-    "partCount": 67,
+    "partCount": 107,
     "partsStatus": "pdf-extract-v85-drive"
   },
   {
@@ -28753,7 +28768,7 @@
     "modelsInPdf": [
       "YT-85600"
     ],
-    "partCount": 177,
+    "partCount": 197,
     "partsStatus": "pdf-extract-v85-drive"
   },
   {
@@ -29030,7 +29045,7 @@
     "modelsInPdf": [
       "YT-85715"
     ],
-    "partCount": 54,
+    "partCount": 71,
     "partsStatus": "pdf-extract-v85-drive"
   },
   {
@@ -29180,7 +29195,7 @@
     "modelsInPdf": [
       "YT-85830"
     ],
-    "partCount": 598,
+    "partCount": 851,
     "partsStatus": "pdf-extract-v85-drive"
   },
   {
@@ -29255,7 +29270,7 @@
     "modelsInPdf": [
       "YT-85860"
     ],
-    "partCount": 53,
+    "partCount": 76,
     "partsStatus": "pdf-extract-v85-drive"
   },
   {
@@ -29480,7 +29495,7 @@
     "modelsInPdf": [
       "YT-86106"
     ],
-    "partCount": 66,
+    "partCount": 94,
     "partsStatus": "pdf-extract-v85-drive"
   },
   {
@@ -29680,7 +29695,7 @@
     "modelsInPdf": [
       "YT-86155"
     ],
-    "partCount": 65,
+    "partCount": 85,
     "partsStatus": "pdf-extract-v85-drive"
   },
   {
@@ -29855,7 +29870,7 @@
     "modelsInPdf": [
       "YT-86240"
     ],
-    "partCount": 150,
+    "partCount": 149,
     "partsStatus": "pdf-extract-v85-drive"
   },
   {
@@ -29880,7 +29895,7 @@
     "modelsInPdf": [
       "YT-86300"
     ],
-    "partCount": 286,
+    "partCount": 337,
     "partsStatus": "pdf-extract-v85-drive"
   },
   {
@@ -29905,7 +29920,7 @@
     "modelsInPdf": [
       "YT-86305"
     ],
-    "partCount": 115,
+    "partCount": 501,
     "partsStatus": "pdf-extract-v85-drive"
   },
   {
@@ -30537,7 +30552,7 @@
     "id": "drive-105oFJqRI0PIKlpxMzFO_ohc4Xp26qlW--YG-03000",
     "deviceIndex": "YG-03000",
     "brand": "YATO GASTRO",
-    "title": "YG-03000",
+    "title": "YG-03000 - BLENDER SILNIK BEZSZCZOTKOWY 750W/377MM",
     "type": "pdf",
     "fileName": "Czesci_zamienne_YG-03000.pdf",
     "mimeType": "application/pdf",
@@ -30980,7 +30995,7 @@
     "modelsInPdf": [
       "YG-03087"
     ],
-    "partCount": 54,
+    "partCount": 55,
     "partsStatus": "pdf-extract-v85-drive"
   },
   {
@@ -31005,7 +31020,7 @@
     "modelsInPdf": [
       "YG-03090"
     ],
-    "partCount": 19,
+    "partCount": 18,
     "partsStatus": "pdf-extract-v85-drive"
   },
   {
@@ -31055,7 +31070,7 @@
     "modelsInPdf": [
       "YG-03110"
     ],
-    "partCount": 57,
+    "partCount": 64,
     "partsStatus": "pdf-extract-v85-drive"
   },
   {
@@ -31105,7 +31120,7 @@
     "modelsInPdf": [
       "YG-03130"
     ],
-    "partCount": 58,
+    "partCount": 64,
     "partsStatus": "pdf-extract-v85-drive"
   },
   {
@@ -31887,7 +31902,7 @@
     "id": "drive-1e2HtAwqqktn2mD3_0hcuf06k83MrFFld-YG-04556",
     "deviceIndex": "YG-04556",
     "brand": "YATO GASTRO",
-    "title": "YG-04556",
+    "title": "YG-04556 - ELEKTRYCZNY GRILL KONTAKTOWY RYFLOWANY 32CM",
     "type": "pdf",
     "fileName": "Czesci_zamienne_YG-04556.pdf",
     "mimeType": "application/pdf",
@@ -33030,7 +33045,7 @@
     "modelsInPdf": [
       "YG-05040"
     ],
-    "partCount": 80,
+    "partCount": 70,
     "partsStatus": "pdf-extract-v85-drive"
   },
   {
@@ -33580,7 +33595,7 @@
     "modelsInPdf": [
       "YG-05210"
     ],
-    "partCount": 51,
+    "partCount": 27,
     "partsStatus": "pdf-extract-v85-drive"
   },
   {
@@ -34105,7 +34120,7 @@
     "modelsInPdf": [
       "YG-05255"
     ],
-    "partCount": 51,
+    "partCount": 17,
     "partsStatus": "pdf-extract-v85-drive"
   },
   {
@@ -34130,7 +34145,7 @@
     "modelsInPdf": [
       "YG-05256"
     ],
-    "partCount": 55,
+    "partCount": 28,
     "partsStatus": "pdf-extract-v85-drive"
   },
   {
@@ -34230,7 +34245,7 @@
     "modelsInPdf": [
       "YG-05260"
     ],
-    "partCount": 54,
+    "partCount": 29,
     "partsStatus": "pdf-extract-v85-drive"
   },
   {
@@ -34255,7 +34270,7 @@
     "modelsInPdf": [
       "YG-05262"
     ],
-    "partCount": 55,
+    "partCount": 24,
     "partsStatus": "pdf-extract-v85-drive"
   },
   {
@@ -34280,7 +34295,7 @@
     "modelsInPdf": [
       "YG-05270"
     ],
-    "partCount": 50,
+    "partCount": 15,
     "partsStatus": "pdf-extract-v85-drive"
   },
   {
@@ -34305,7 +34320,7 @@
     "modelsInPdf": [
       "YG-05275"
     ],
-    "partCount": 50,
+    "partCount": 22,
     "partsStatus": "pdf-extract-v85-drive"
   },
   {
@@ -34330,7 +34345,7 @@
     "modelsInPdf": [
       "YG-05280"
     ],
-    "partCount": 48,
+    "partCount": 21,
     "partsStatus": "pdf-extract-v85-drive"
   },
   {
@@ -34380,7 +34395,7 @@
     "modelsInPdf": [
       "YG-05290"
     ],
-    "partCount": 55,
+    "partCount": 16,
     "partsStatus": "pdf-extract-v85-drive"
   },
   {
@@ -34405,7 +34420,7 @@
     "modelsInPdf": [
       "YG-05300"
     ],
-    "partCount": 51,
+    "partCount": 18,
     "partsStatus": "pdf-extract-v85-drive"
   },
   {
@@ -34430,7 +34445,7 @@
     "modelsInPdf": [
       "YG-05305"
     ],
-    "partCount": 48,
+    "partCount": 13,
     "partsStatus": "pdf-extract-v85-drive"
   },
   {
@@ -34455,7 +34470,7 @@
     "modelsInPdf": [
       "YG-05310"
     ],
-    "partCount": 58,
+    "partCount": 22,
     "partsStatus": "pdf-extract-v85-drive"
   },
   {
@@ -34480,7 +34495,7 @@
     "modelsInPdf": [
       "YG-05320"
     ],
-    "partCount": 25,
+    "partCount": 15,
     "partsStatus": "pdf-extract-v85-drive"
   },
   {
@@ -34505,7 +34520,7 @@
     "modelsInPdf": [
       "YG-05321"
     ],
-    "partCount": 25,
+    "partCount": 15,
     "partsStatus": "pdf-extract-v85-drive"
   },
   {
@@ -34530,7 +34545,7 @@
     "modelsInPdf": [
       "YG-05322"
     ],
-    "partCount": 25,
+    "partCount": 15,
     "partsStatus": "pdf-extract-v85-drive"
   },
   {
@@ -34555,7 +34570,7 @@
     "modelsInPdf": [
       "YG-05323"
     ],
-    "partCount": 25,
+    "partCount": 15,
     "partsStatus": "pdf-extract-v85-drive"
   },
   {
@@ -34630,7 +34645,7 @@
     "modelsInPdf": [
       "YG-05332"
     ],
-    "partCount": 25,
+    "partCount": 15,
     "partsStatus": "pdf-extract-v85-drive"
   },
   {

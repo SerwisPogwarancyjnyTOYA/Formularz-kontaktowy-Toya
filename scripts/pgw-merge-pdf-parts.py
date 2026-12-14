@@ -36,6 +36,12 @@ def is_generic(title, idx):
     return not t or GENERIC.search(t) is not None or t.upper() == (idx or "").upper()
 
 
+def file_is_for(r, idx):
+    """Plik nazwany indeksem urządzenia (Czesci_zamienne_<indeks>.pdf): literówka w tytule PDF, nie inne urządzenie."""
+    fn = (r.get("fileName") or "").upper()
+    return re.search(r"_" + re.escape(idx.upper()) + r"(\.PDF$|_)", fn) is not None
+
+
 def digits(s):
     return re.sub(r"\D", "", s or "")
 
@@ -74,6 +80,11 @@ def main():
     drw_by_id = {d["id"]: d for d in drawings}
 
     out, stats, skipped, renamed, mismatch = {}, collections.Counter(), [], [], []
+    # urządzenia, które już mają części w parts.json (np. scalone PDF-y v79-v81), też mają listę
+    for idx in {p["deviceIndex"] for p in parts}:
+        if idx in dev_by_idx and not dev_by_idx[idx].get("hasPartsList"):
+            dev_by_idx[idx]["hasPartsList"] = True
+            stats["flag_from_parts_json"] += 1
     for r in ext["results"]:
         did, idx = r["drawingId"], r["deviceIndex"]
         stats["pdf"] += 1
@@ -90,7 +101,9 @@ def main():
             skipped.append((idx, r.get("fileName") or did, f"tylko {len(rows)} poprawnych wierszy"))
             continue
         name, brand, same = parse_title(r.get("title", ""), idx)
-        if r.get("title") and not same:
+        typo = bool(name) and not same and file_is_for(r, idx)
+        same = same or typo
+        if typo:
             mismatch.append((idx, r["title"]))
         out[did] = {"d": idx, "t": r.get("title", "") if same else "",
                     "r": [[x["position"], x["partIndex"], x["namePl"], x["nameEn"], x.get("sapUn", "")] for x in rows]}
@@ -120,10 +133,11 @@ def main():
 
     # nazwy urządzeń także z PDF-ów, które mają tytuł, ale nie tabelę
     for r in ext["results"]:
-        if r["status"] == "ok" or not r.get("title"):
+        if r["drawingId"] in out or not r.get("title"):
             continue
         idx = r["deviceIndex"]
         name, brand, same = parse_title(r["title"], idx)
+        same = same or (bool(name) and file_is_for(r, idx))
         dev = dev_by_idx.get(idx)
         if dev and name and same and is_generic(dev.get("title"), idx):
             renamed.append((idx, dev.get("title"), name))
@@ -146,11 +160,11 @@ def main():
         f.write(f"- przejrzane PDF-y: {stats['pdf']}\n- rysunki z nową listą części: {stats['drawings_with_parts']}\n")
         f.write(f"- nowe pozycje części: {stats['parts']}\n- urządzenia z listą części łącznie: {with_list} z {len(devices)}\n")
         f.write(f"- urządzenia z poprawioną nazwą: {len(renamed)}\n- urządzenia nadal z nazwą ogólną: {generic_left}\n")
-        f.write(f"- tytuł PDF z innym indeksem niż urządzenie (nazwa nie zmieniona): {len(mismatch)}\n\n")
+        f.write(f"- tytuł PDF z literówką w indeksie (nazwa wzięta z pliku urządzenia): {len(mismatch)}\n\n")
         f.write("## Pominięte (do ręcznego sprawdzenia)\n\n| Urządzenie | Plik | Powód |\n|---|---|---|\n")
         for idx, fn, why in sorted(skipped):
             f.write(f"| {idx} | {fn} | {why} |\n")
-        f.write("\n## Tytuł PDF z innym indeksem\n\n| Urządzenie | Tytuł w PDF |\n|---|---|\n")
+        f.write("\n## Literówka w indeksie w tytule PDF (nazwa wzięta, bo plik jest nazwany indeksem urządzenia)\n\n| Urządzenie | Tytuł w PDF |\n|---|---|\n")
         for idx, t in sorted(mismatch):
             f.write(f"| {idx} | {t} |\n")
     print(dict(stats), "with_list", with_list, "generic_left", generic_left)

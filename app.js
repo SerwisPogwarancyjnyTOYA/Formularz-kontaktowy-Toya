@@ -46,7 +46,7 @@
       state.drawings = await loadFirst(urls.drawings || ['data/drawings.json'], []);
       state.parts = await loadFirst(urls.parts || ['data/parts.json'], []);
       state.parts = arr(state.parts).concat(expandPdfParts(await loadFirst(urls.partsPdf || ['data/parts-pdf-v85.json'], {}), state.parts));
-      state.driveMap = await loadAll(urls.driveMap || ['data/drive-drawings-map.full.json', 'data/drive-drawings-map.converted.json', 'data/drive-drawings-map.json'], [], 'driveMap');
+      state.driveMap = await loadAll(urls.driveMap || ['data/drive-drawings-map.full.json', 'data/drive-drawings-map.converted.json'], [], 'driveMap');
       state.brandOverrides = await loadFirst(urls.brandOverrides || ['data/brand-resolution-overrides.json'], {});
       state.pdfHeaderOverrides = await loadFirst(urls.pdfHeaderOverrides || ['data/pdf-header-overrides.json'], {});
       state.pdfDeviceOverrides = await loadFirst(urls.pdfDeviceOverrides || ['data/pdf-device-overrides.json'], {});
@@ -85,6 +85,14 @@
       setStatus('Nie udało się załadować danych', 'warn');
       els.deviceResults.innerHTML = `<div class="device-card"><div><h3>Błąd ładowania katalogu</h3><p>${escapeHtml(error.message || error)}</p></div></div>`;
     }
+  }
+
+  // v86: nazwa części w języku strony (PL zawsze w mailu do serwisu; EN pokazywana w wersji angielskiej)
+  function partNameHtml(p) {
+    const pl = String(p?.namePl || '').trim();
+    const en = String(p?.nameEn || '').trim();
+    if (!pl || !en || pl === en) return escapeHtml(pl || en);
+    return `<span class="pn-pl">${escapeHtml(pl)}</span><span class="pn-en">${escapeHtml(en)}</span>`;
   }
 
   // v85: zwarte listy części wyciągnięte z rysunków PDF (scripts/pgw-merge-pdf-parts.py)
@@ -1119,7 +1127,7 @@
       return `<tr class="${selected ? 'selected-row' : ''}">
         <td>${escapeHtml(p.position || '')}</td>
         <td>${escapeHtml(p.partIndex || '')}</td>
-        <td>${escapeHtml(p.namePl || p.nameEn || '')}${assemblyNoticeHtml(p)}</td>
+        <td>${partNameHtml(p)}${assemblyNoticeHtml(p)}</td>
         <td><button type="button" class="${selected ? '' : 'primary'}" data-part="${escapeAttr(p.id)}">${selected ? 'Dodano' : 'Dodaj'}</button></td>
       </tr>`;
     }).join('');
@@ -1224,7 +1232,7 @@
         const drawing = group.drawing || {};
         const title = displayDeviceName(device, drawing) || device.title || drawing.title || '';
         const rows = group.items.map(({part, qty}) => `<div class="basket-item">
-          <div><strong>poz. ${escapeHtml(part.position || '-')} • ${escapeHtml(part.partIndex || '')}</strong><span>${escapeHtml(part.namePl || part.nameEn || '')}${escapeHtml(formatAssemblyInline(part))}</span>${assemblyNoticeHtml(part)}</div>
+          <div><strong>poz. ${escapeHtml(part.position || '-')} • ${escapeHtml(part.partIndex || '')}</strong><span>${partNameHtml(part)}${escapeHtml(formatAssemblyInline(part))}</span>${assemblyNoticeHtml(part)}</div>
           <div class="qty">
             <button type="button" data-dec="${escapeAttr(part.id)}">−</button>
             <input value="${qty}" inputmode="numeric" data-qty="${escapeAttr(part.id)}" />
@@ -1404,7 +1412,9 @@
     progressIds.forEach((id, i) => {
       const el = $(id); if (!el) return;
       el.classList.toggle('done', flags[i]);
-      el.classList.toggle('active', i + 1 === state.step);
+      // 4 kroki formularza na 5 punktów postępu: krok 2 obejmuje rysunek i części
+      const activeIdx = ({1: 0, 2: flags[1] ? 2 : 1, 3: 3, 4: 4})[state.step] ?? 0;
+      el.classList.toggle('active', i === activeIdx);
     });
   }
 
