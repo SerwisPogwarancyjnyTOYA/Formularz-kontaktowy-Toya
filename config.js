@@ -1,9 +1,12 @@
 window.PGW_CONFIG = {
   supportedLanguages: ['pl','en'],
   defaultLanguage: 'pl',
-  version: '20260714-v82-ui-i18n-foundation',
+  version: '20261214-v84-naprawy-wysylka-maili',
   appName: 'Formularz zapytania o części',
-  recipientEmail: 'service@yato.pl',
+  recipientEmail: 'serwispogwarancyjnytoya@gmail.com',
+  // Adres /exec wdrożonego Google Apps Script (scripts/pgw-wysylka-formularza.gs).
+  // Pusty = przycisk wysyłki ukryty, zostaje tylko kopiowanie treści.
+  mailEndpoint: '',
   storageMode: 'drive',
   releaseChannel: 'stable-v82',
   cachePolicy: 'no-store',

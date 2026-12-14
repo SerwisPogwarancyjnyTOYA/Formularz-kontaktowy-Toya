@@ -188,7 +188,23 @@
     "NIP wygląda poprawnie — możesz pobrać dane firmy.": "Tax ID looks valid — you can fetch the company details.",
     "NIP ma 10 cyfr, ale suma kontrolna wygląda podejrzanie. Możesz sprawdzić lub wpisać dane ręcznie.": "The tax ID has 10 digits, but the checksum looks suspicious. You can check it or enter the data manually.",
     "Wpisz kod w formacie 00-000.": "Enter the code in 00-000 format.",
-    "Nie mam tego kodu w lokalnej bazie — wpisz miejscowość ręcznie.": "This code is not in the local database — enter the city manually."
+    "Nie mam tego kodu w lokalnej bazie — wpisz miejscowość ręcznie.": "This code is not in the local database — enter the city manually.",
+    "Na końcu wyślesz zapytanie do serwisu jednym kliknięciem albo skopiujesz gotową treść maila.": "At the end you can send the enquiry to the service with one click or copy the ready email text.",
+    "4. Wyślij zapytanie": "4. Send enquiry",
+    "Wyślij zapytanie": "Send enquiry",
+    "Sprawdź i wyślij zapytanie": "Check and send the enquiry",
+    "Sprawdź treść poniżej. Możesz wysłać ją od razu przyciskiem albo skopiować i wysłać ze swojej poczty na": "Check the text below. You can send it right away with the button, or copy it and send it from your own mailbox to",
+    "Zgadzam się na przetwarzanie podanych danych przez Serwis Pogwarancyjny TOYA w celu odpowiedzi na to zapytanie.": "I agree to TOYA After-Warranty Service processing the data provided in order to reply to this enquiry.",
+    "Wyślij zapytanie do serwisu": "Send enquiry to the service",
+    "Wysyłam zapytanie…": "Sending the enquiry…",
+    "Podaj poprawny email albo telefon (krok 3).": "Enter a valid email address or phone number (step 3).",
+    "Zaznacz zgodę na przetwarzanie danych.": "Please tick the data processing consent.",
+    "Chwilowo za dużo zapytań. Spróbuj za kilka minut albo skopiuj treść i wyślij ją ze swojej poczty.": "Too many enquiries right now. Try again in a few minutes, or copy the text and send it from your own mailbox.",
+    "Dzienny limit wysyłki został wyczerpany. Skopiuj treść poniżej i wyślij ją ze swojej poczty.": "The daily sending limit has been reached. Copy the text below and send it from your own mailbox.",
+    "Treść zapytania jest pusta. Wróć do poprzednich kroków.": "The enquiry is empty. Go back to the previous steps.",
+    "Nie udało się wysłać (brak połączenia lub błąd serwera). Skopiuj treść poniżej i wyślij ją na adres serwisu ze swojej poczty.": "Sending failed (no connection or server error). Copy the text below and send it to the service address from your own mailbox.",
+    "Sprawdź treść i wyślij ją przyciskiem albo skopiuj i wyślij ze swojej poczty na adres serwisu.": "Check the text and send it with the button, or copy it and send it from your own mailbox to the service address.",
+    "Podaj dane kontaktowe. Faktura i wysyłka są opcjonalne. Nic nie zostanie wysłane, dopóki sam tego nie zatwierdzisz w ostatnim kroku.": "Enter your contact details. Invoice and shipping are optional. Nothing is sent until you confirm it in the last step."
   }
 };
   const sourceText = new WeakMap();
@@ -222,7 +238,8 @@
       [/^Urządzenie (\d+):/, (_, n) => `Machine ${n}:`],
       [/^Rysunek serwisowy (.+)$/, (_, x) => `Service drawing ${x}`],
       [/^Rysunek z listą części - ([\d\s.,]+) części$/, (_, n) => `Drawing with parts list — ${n} parts`],
-      [/^Pobrano: (.+)\. Sprawdź dane przed wysłaniem\.$/, (_, company) => `Fetched: ${company}. Check the details before sending.`]
+      [/^Pobrano: (.+)\. Sprawdź dane przed wysłaniem\.$/, (_, company) => `Fetched: ${company}. Check the details before sending.`],
+      [/^Wysłano\. Numer zgłoszenia: (\S+)\. Serwis odpowie na podany email lub telefon\.$/, (_, id) => `Sent. Enquiry number: ${id}. The service will reply by email or phone.`]
     ];
     for (const [rx, fn] of repl) {
       const m = t.match(rx);

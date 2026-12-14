@@ -1,3 +1,10 @@
+## 20261214-v84-naprawy-wysylka-maili
+- Naprawiono błąd blokujący: kliknięcie „Wybierz” przy urządzeniu nic nie robiło (funkcja `drawingSelectionScore` była poza modułem, `state is not defined`). Strona na żywo ma ten błąd.
+- Naprawiono filtr marek: przyciski pokazywały liczbę zamiast marki i „0 urządzeń”.
+- Dodano wysyłkę zapytania jednym kliknięciem na serwispogwarancyjnytoya@gmail.com przez Google Apps Script (`scripts/pgw-wysylka-formularza.gs`, `mail-send.js`). Zgoda RODO, ochrona przed botami i limitem, numer zgłoszenia, rejestr w Arkuszu Google.
+- Gdy `mailEndpoint` w `config.js` jest pusty, przycisk jest ukryty i działa dotychczasowe kopiowanie treści.
+- Adresat zapytań: serwispogwarancyjnytoya@gmail.com (zamiast service@yato.pl).
+
 
 ## 20260714-v83-repo-sync-ui-i18n-pdf-fixes
 - Aktualizacja przygotowana do bezpośredniego wrzucenia w repozytorium Google Drive.
