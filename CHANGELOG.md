@@ -1,3 +1,13 @@
+## 20261214-v86-uzupelnienia-list-czesci
+- Listy części ma teraz 1400 z 1411 urządzeń (w v85: 1374). Lepsze czytanie tabel bez linii siatki: dodatkowe kolumny z kodami fabrycznymi, pozycja i indeks w jednej linii, polskie nazwy pod nagłówkiem „MATERIAL”.
+- Mniej pozycji bez nazwy (z 2474 do 1235 przed filtrem) i mniej sklejonych nazw PL+EN.
+- Nazwy urządzeń także tam, gdzie w tytule PDF jest literówka w indeksie, ale plik jest nazwany indeksem urządzenia (raport: `reports/pdf-parts-v85.md`).
+- Wersja EN strony pokazuje angielskie nazwy części (mail do serwisu zostaje po polsku).
+- Postęp zapytania podświetla właściwy krok (wcześniej w kroku 4 podświetlał „Uzupełnij dane”).
+- Usunięto zapytanie o nieistniejący plik `data/drive-drawings-map.json` (błąd 404 w konsoli).
+- Pozostałe 11 urządzeń: 8 ma listę części tylko jako obrazek w PDF, 3 do ręcznego sprawdzenia.
+
+
 ## 20261214-v85-listy-czesci-z-pdf
 - Listy części dla prawie całego katalogu: 1374 z 1411 urządzeń ma teraz listę części (wcześniej 57). Dodano 66 848 pozycji wyciągniętych z tabel w rysunkach PDF z Google Drive (`data/parts-pdf-v85.json`, zwarty format, ok. 0,7 MB po kompresji).
 - Prawdziwe nazwy urządzeń ze stron tytułowych PDF (np. „79106 — SZLIFIERKA KĄTOWA 710W 115MM” zamiast samego indeksu), w tym marka z dopisku /LUND/, /STHOR/ itd., gdy wcześniej była „INNE”.

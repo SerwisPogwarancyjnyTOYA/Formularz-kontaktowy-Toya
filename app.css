@@ -291,3 +291,7 @@ html[data-theme="dark"] .assembly-notice{background:rgba(251,146,60,.10);color:#
 .final-checklist .check-row.warn span::before{content:"! ";color:#b45309}
 .progress-card li.active{color:inherit;text-decoration:underline;text-underline-offset:3px}
 .progress-card li.done,.progress-card li.done.active{color:var(--green);font-weight:800}
+/* v86: nazwy części zależnie od języka strony */
+.pn-en{display:none}
+html[lang="en"] .pn-en{display:inline}
+html[lang="en"] .pn-pl{display:none}

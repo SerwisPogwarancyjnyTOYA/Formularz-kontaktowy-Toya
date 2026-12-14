@@ -1062,7 +1062,7 @@
   {
     "deviceIndex": "67034",
     "brand": "LUND",
-    "title": "67034",
+    "title": "LAMPA OWADOBÓJCZA UV-A 41W",
     "drawings": [
       "drive-1Tie2PNeQSfDNL44ymrVTpHSTX9ibE9Bn-67034"
     ],
@@ -1074,7 +1074,11 @@
     "catalogStatus": "pdf-and-parts-list",
     "brandConfidence": "guessed_high",
     "reviewStatus": "guessed_needs_confirmation",
-    "brandReason": "Zakres AGD/domowy 67–68xxx; potwierdzone przykłady LUND w rodzinie 67xxx."
+    "brandReason": "Zakres AGD/domowy 67–68xxx; potwierdzone przykłady LUND w rodzinie 67xxx.",
+    "deviceName": "LAMPA OWADOBÓJCZA UV-A 41W",
+    "displayTitle": "67034 — LAMPA OWADOBÓJCZA UV-A 41W",
+    "headerSource": "pdf-extract-v85-drive",
+    "headerConfidence": "high"
   },
   {
     "deviceIndex": "67090",
@@ -1205,19 +1209,23 @@
   {
     "deviceIndex": "67113",
     "brand": "LUND",
-    "title": "67113",
+    "title": "ODKURZACZ PIONOWY 600W, 18KPA",
     "drawings": [
       "drive-1dVIGzYk4NPHLfogE4yIMQNAYo839Fxm7-67113"
     ],
     "parts": [],
     "public": true,
     "hasPartsPdf": true,
-    "hasPartsList": false,
+    "hasPartsList": true,
     "source": "GOOGLE_DRIVE_FULL_MANIFEST",
-    "catalogStatus": "pdf-only",
+    "catalogStatus": "pdf-and-parts-list",
     "brandConfidence": "guessed_high",
     "reviewStatus": "guessed_needs_confirmation",
-    "brandReason": "Zakres AGD/domowy 67–68xxx; potwierdzone przykłady LUND w rodzinie 67xxx."
+    "brandReason": "Zakres AGD/domowy 67–68xxx; potwierdzone przykłady LUND w rodzinie 67xxx.",
+    "deviceName": "ODKURZACZ PIONOWY 600W, 18KPA",
+    "displayTitle": "67113 — ODKURZACZ PIONOWY 600W, 18KPA",
+    "headerSource": "pdf-extract-v85-drive",
+    "headerConfidence": "high"
   },
   {
     "deviceIndex": "67120",
@@ -4159,9 +4167,9 @@
     "parts": [],
     "public": true,
     "hasPartsPdf": true,
-    "hasPartsList": false,
+    "hasPartsList": true,
     "source": "GOOGLE_DRIVE_FULL_MANIFEST",
-    "catalogStatus": "pdf-only",
+    "catalogStatus": "pdf-and-parts-list",
     "brandConfidence": "guessed_medium",
     "reviewStatus": "guessed_needs_confirmation",
     "brandReason": "Zakres 73xxx przypisany do LUND na podstawie potwierdzonego 73060 i sąsiedztwa AGD.",
@@ -4403,7 +4411,7 @@
   {
     "deviceIndex": "75674",
     "brand": "FALA",
-    "title": "75674",
+    "title": "BATERIA ZLEWOZMYWAKOWA ŚCIENNA Z ELASTYCZNĄ WYLEWKĄ FLEXIBLE GREEN",
     "drawings": [
       "drive-1FOvabGctbkX0dP3-2CdkA4zINFfYfuy2-75674"
     ],
@@ -4415,7 +4423,11 @@
     "catalogStatus": "pdf-and-parts-list",
     "brandConfidence": "guessed_high",
     "reviewStatus": "guessed_needs_confirmation",
-    "brandReason": "Zakres 75xxx przypisany do FALA/armatura; wszystkie pozycje zostają oznaczone jako zgadnięte."
+    "brandReason": "Zakres 75xxx przypisany do FALA/armatura; wszystkie pozycje zostają oznaczone jako zgadnięte.",
+    "deviceName": "BATERIA ZLEWOZMYWAKOWA ŚCIENNA Z ELASTYCZNĄ WYLEWKĄ FLEXIBLE GREEN",
+    "displayTitle": "75674 — BATERIA ZLEWOZMYWAKOWA ŚCIENNA Z ELASTYCZNĄ WYLEWKĄ FLEXIBLE GREEN",
+    "headerSource": "pdf-extract-v85-drive",
+    "headerConfidence": "high"
   },
   {
     "deviceIndex": "75685",
@@ -8329,7 +8341,7 @@
   {
     "deviceIndex": "79254",
     "brand": "STHOR",
-    "title": "79254",
+    "title": "PILARKA 1200W 160MM",
     "drawings": [
       "drive-1giLuN7cH1zWQMhct_-GkTBHIag3--sdQ-79254"
     ],
@@ -8341,7 +8353,11 @@
     "catalogStatus": "pdf-and-parts-list",
     "brandConfidence": "guessed_medium",
     "reviewStatus": "guessed_needs_confirmation",
-    "brandReason": "Zakres 79xxx; w seedzie wiele potwierdzonych STHOR 79005/79030/791xx/79354."
+    "brandReason": "Zakres 79xxx; w seedzie wiele potwierdzonych STHOR 79005/79030/791xx/79354.",
+    "deviceName": "PILARKA 1200W 160MM",
+    "displayTitle": "79254 — PILARKA 1200W 160MM",
+    "headerSource": "pdf-extract-v85-drive",
+    "headerConfidence": "high"
   },
   {
     "deviceIndex": "79257",
@@ -10437,7 +10453,7 @@
   {
     "deviceIndex": "81110",
     "brand": "YATO",
-    "title": "81110",
+    "title": "KLUCZ PNEUMATYCZNY UDAROWY 1/2'' 340NM",
     "drawings": [
       "drive-18qdLxx3FgPmtcSzF_w5QZ7-g4WhEiQTA-81110"
     ],
@@ -10449,7 +10465,11 @@
     "catalogStatus": "pdf-and-parts-list",
     "brandConfidence": "guessed_medium",
     "reviewStatus": "guessed_needs_confirmation",
-    "brandReason": "Zakres 81–82xxx; w manifeście większość 82xxx to YATO, ale plik nie miał prefiksu YT."
+    "brandReason": "Zakres 81–82xxx; w manifeście większość 82xxx to YATO, ale plik nie miał prefiksu YT.",
+    "deviceName": "KLUCZ PNEUMATYCZNY UDAROWY 1/2'' 340NM",
+    "displayTitle": "81110 — KLUCZ PNEUMATYCZNY UDAROWY 1/2'' 340NM",
+    "headerSource": "pdf-extract-v85-drive",
+    "headerConfidence": "high"
   },
   {
     "deviceIndex": "81617",
@@ -10802,7 +10822,7 @@
   {
     "deviceIndex": "YG-03000",
     "brand": "YATO GASTRO",
-    "title": "YG-03000",
+    "title": "BLENDER SILNIK BEZSZCZOTKOWY 750W/377MM",
     "drawings": [
       "drive-105oFJqRI0PIKlpxMzFO_ohc4Xp26qlW--YG-03000"
     ],
@@ -10814,7 +10834,11 @@
     "catalogStatus": "pdf-and-parts-list",
     "brandConfidence": "confirmed",
     "reviewStatus": "confirmed_or_hard_rule",
-    "brandReason": "zachowano markę z manifestu"
+    "brandReason": "zachowano markę z manifestu",
+    "deviceName": "BLENDER SILNIK BEZSZCZOTKOWY 750W/377MM",
+    "displayTitle": "YG-03000 — BLENDER SILNIK BEZSZCZOTKOWY 750W/377MM",
+    "headerSource": "pdf-extract-v85-drive",
+    "headerConfidence": "high"
   },
   {
     "deviceIndex": "YG-03006",
@@ -12019,7 +12043,7 @@
   {
     "deviceIndex": "YG-04556",
     "brand": "YATO GASTRO",
-    "title": "YG-04556",
+    "title": "ELEKTRYCZNY GRILL KONTAKTOWY RYFLOWANY 32CM",
     "drawings": [
       "drive-1e2HtAwqqktn2mD3_0hcuf06k83MrFFld-YG-04556"
     ],
@@ -12031,7 +12055,11 @@
     "catalogStatus": "pdf-and-parts-list",
     "brandConfidence": "confirmed",
     "reviewStatus": "confirmed_or_hard_rule",
-    "brandReason": "zachowano markę z manifestu"
+    "brandReason": "zachowano markę z manifestu",
+    "deviceName": "ELEKTRYCZNY GRILL KONTAKTOWY RYFLOWANY 32CM",
+    "displayTitle": "YG-04556 — ELEKTRYCZNY GRILL KONTAKTOWY RYFLOWANY 32CM",
+    "headerSource": "pdf-extract-v85-drive",
+    "headerConfidence": "high"
   },
   {
     "deviceIndex": "YG-04557",
@@ -14954,7 +14982,7 @@
   {
     "deviceIndex": "YG-09226",
     "brand": "YATO GASTRO",
-    "title": "YG-09226",
+    "title": "PLASTIKOWY TERMOS TRANSPORTOWY 30L",
     "drawings": [
       "drive-1OGWaSFzC6Xx59P1NeQq0TfeRQVqxUvYv-YG-09226"
     ],
@@ -14966,12 +14994,15 @@
     "catalogStatus": "pdf-only",
     "brandConfidence": "confirmed",
     "reviewStatus": "confirmed_or_hard_rule",
-    "brandReason": "zachowano markę z manifestu"
+    "brandReason": "zachowano markę z manifestu",
+    "deviceName": "PLASTIKOWY TERMOS TRANSPORTOWY 30L",
+    "displayTitle": "YG-09226 — PLASTIKOWY TERMOS TRANSPORTOWY 30L",
+    "headerSource": "pdf-extract-v85-drive"
   },
   {
     "deviceIndex": "YG-09227",
     "brand": "YATO GASTRO",
-    "title": "YG-09227",
+    "title": "PLASTIKOWY TERMOS TRANSPORTOWY 48L",
     "drawings": [
       "drive-1dOFvQAvhlDYnTIAiQu1F6FmExhvmCQUJ-YG-09227"
     ],
@@ -14983,7 +15014,10 @@
     "catalogStatus": "pdf-only",
     "brandConfidence": "confirmed",
     "reviewStatus": "confirmed_or_hard_rule",
-    "brandReason": "zachowano markę z manifestu"
+    "brandReason": "zachowano markę z manifestu",
+    "deviceName": "PLASTIKOWY TERMOS TRANSPORTOWY 48L",
+    "displayTitle": "YG-09227 — PLASTIKOWY TERMOS TRANSPORTOWY 48L",
+    "headerSource": "pdf-extract-v85-drive"
   },
   {
     "deviceIndex": "YG-09230",
@@ -15550,7 +15584,7 @@
   {
     "deviceIndex": "YT-05856",
     "brand": "YATO",
-    "title": "YT-05856",
+    "title": "PRZECINARKA DO NAKRĘTEK 18V (KORPUS)",
     "drawings": [
       "drive-1wgFrbX4F4o_yr3V-zM3i3n0dGsi5mqU0-YT-05856"
     ],
@@ -15562,7 +15596,11 @@
     "catalogStatus": "pdf-and-parts-list",
     "brandConfidence": "confirmed",
     "reviewStatus": "confirmed_or_hard_rule",
-    "brandReason": "zachowano markę z manifestu"
+    "brandReason": "zachowano markę z manifestu",
+    "deviceName": "PRZECINARKA DO NAKRĘTEK 18V (KORPUS)",
+    "displayTitle": "YT-05856 — PRZECINARKA DO NAKRĘTEK 18V (KORPUS)",
+    "headerSource": "pdf-extract-v85-drive",
+    "headerConfidence": "high"
   },
   {
     "deviceIndex": "YT-06845",
@@ -15685,7 +15723,7 @@
   {
     "deviceIndex": "YT-07069",
     "brand": "YATO",
-    "title": "YT-07069",
+    "title": "TOWOTNICA / SMAROWNICA PNEUMATYCZNA 45L",
     "drawings": [
       "drive-10obSeu9r60nnPFQHZ053-5V8c5j-yZRe-YT-07069"
     ],
@@ -15697,7 +15735,11 @@
     "catalogStatus": "pdf-and-parts-list",
     "brandConfidence": "confirmed",
     "reviewStatus": "confirmed_or_hard_rule",
-    "brandReason": "zachowano markę z manifestu"
+    "brandReason": "zachowano markę z manifestu",
+    "deviceName": "TOWOTNICA / SMAROWNICA PNEUMATYCZNA 45L",
+    "displayTitle": "YT-07069 — TOWOTNICA / SMAROWNICA PNEUMATYCZNA 45L",
+    "headerSource": "pdf-extract-v85-drive",
+    "headerConfidence": "high"
   },
   {
     "deviceIndex": "YT-07190",
@@ -15814,9 +15856,9 @@
     "parts": [],
     "public": true,
     "hasPartsPdf": true,
-    "hasPartsList": false,
+    "hasPartsList": true,
     "source": "GOOGLE_DRIVE_FULL_MANIFEST",
-    "catalogStatus": "pdf-only",
+    "catalogStatus": "pdf-and-parts-list",
     "brandConfidence": "confirmed",
     "reviewStatus": "confirmed_or_hard_rule",
     "brandReason": "zachowano markę z manifestu",
@@ -15827,7 +15869,7 @@
   {
     "deviceIndex": "YT-0762",
     "brand": "YATO",
-    "title": "YT-0762",
+    "title": "ELEKTRONICZNY KLUCZ DYNANOMETR. 1/2\"",
     "drawings": [
       "drive-10u9CsjiZwbB6tvj9OoYcJbukEAOo6OZY-YT-0762"
     ],
@@ -15839,7 +15881,11 @@
     "catalogStatus": "pdf-and-parts-list",
     "brandConfidence": "confirmed",
     "reviewStatus": "confirmed_or_hard_rule",
-    "brandReason": "zachowano markę z manifestu"
+    "brandReason": "zachowano markę z manifestu",
+    "deviceName": "ELEKTRONICZNY KLUCZ DYNANOMETR. 1/2\"",
+    "displayTitle": "YT-0762 — ELEKTRONICZNY KLUCZ DYNANOMETR. 1/2\"",
+    "headerSource": "pdf-extract-v85-drive",
+    "headerConfidence": "high"
   },
   {
     "deviceIndex": "YT-0767",
@@ -18653,19 +18699,23 @@
   {
     "deviceIndex": "YT-79951",
     "brand": "YATO",
-    "title": "YT-79951",
+    "title": "ŁUPARKA DO DREWNA",
     "drawings": [
       "drive-1Pbs4PEAu5pnm-UtrWwcn7Di0JmdvU6Y3-YT-79951"
     ],
     "parts": [],
     "public": true,
     "hasPartsPdf": true,
-    "hasPartsList": false,
+    "hasPartsList": true,
     "source": "GOOGLE_DRIVE_FULL_MANIFEST",
-    "catalogStatus": "pdf-only",
+    "catalogStatus": "pdf-and-parts-list",
     "brandConfidence": "confirmed",
     "reviewStatus": "confirmed_or_hard_rule",
-    "brandReason": "zachowano markę z manifestu"
+    "brandReason": "zachowano markę z manifestu",
+    "deviceName": "ŁUPARKA DO DREWNA",
+    "displayTitle": "YT-79951 — ŁUPARKA DO DREWNA",
+    "headerSource": "pdf-extract-v85-drive",
+    "headerConfidence": "high"
   },
   {
     "deviceIndex": "YT-79955",
@@ -19491,9 +19541,9 @@
     "parts": [],
     "public": true,
     "hasPartsPdf": true,
-    "hasPartsList": false,
+    "hasPartsList": true,
     "source": "GOOGLE_DRIVE_FULL_MANIFEST",
-    "catalogStatus": "pdf-only",
+    "catalogStatus": "pdf-and-parts-list",
     "brandConfidence": "confirmed",
     "reviewStatus": "confirmed_or_hard_rule",
     "brandReason": "zachowano markę z manifestu",
@@ -21297,9 +21347,9 @@
     "parts": [],
     "public": true,
     "hasPartsPdf": true,
-    "hasPartsList": false,
+    "hasPartsList": true,
     "source": "GOOGLE_DRIVE_FULL_MANIFEST",
-    "catalogStatus": "pdf-only",
+    "catalogStatus": "pdf-and-parts-list",
     "brandConfidence": "confirmed",
     "reviewStatus": "confirmed_or_hard_rule",
     "brandReason": "zachowano markę z manifestu",
@@ -22225,9 +22275,9 @@
     "parts": [],
     "public": true,
     "hasPartsPdf": true,
-    "hasPartsList": false,
+    "hasPartsList": true,
     "source": "GOOGLE_DRIVE_FULL_MANIFEST",
-    "catalogStatus": "pdf-only",
+    "catalogStatus": "pdf-and-parts-list",
     "brandConfidence": "confirmed",
     "reviewStatus": "confirmed_or_hard_rule",
     "brandReason": "zachowano markę z manifestu",
@@ -22245,9 +22295,9 @@
     "parts": [],
     "public": true,
     "hasPartsPdf": true,
-    "hasPartsList": false,
+    "hasPartsList": true,
     "source": "GOOGLE_DRIVE_FULL_MANIFEST",
-    "catalogStatus": "pdf-only",
+    "catalogStatus": "pdf-and-parts-list",
     "brandConfidence": "confirmed",
     "reviewStatus": "confirmed_or_hard_rule",
     "brandReason": "zachowano markę z manifestu",
@@ -22265,9 +22315,9 @@
     "parts": [],
     "public": true,
     "hasPartsPdf": true,
-    "hasPartsList": false,
+    "hasPartsList": true,
     "source": "GOOGLE_DRIVE_FULL_MANIFEST",
-    "catalogStatus": "pdf-only",
+    "catalogStatus": "pdf-and-parts-list",
     "brandConfidence": "confirmed",
     "reviewStatus": "confirmed_or_hard_rule",
     "brandReason": "zachowano markę z manifestu",
@@ -22995,9 +23045,9 @@
     "parts": [],
     "public": true,
     "hasPartsPdf": true,
-    "hasPartsList": false,
+    "hasPartsList": true,
     "source": "GOOGLE_DRIVE_FULL_MANIFEST",
-    "catalogStatus": "pdf-only",
+    "catalogStatus": "pdf-and-parts-list",
     "brandConfidence": "confirmed",
     "reviewStatus": "confirmed_or_hard_rule",
     "brandReason": "zachowano markę z manifestu",
@@ -24339,53 +24389,65 @@
   {
     "deviceIndex": "YT-828066",
     "brand": "YATO",
-    "title": "YT-828066",
+    "title": "KLUCZ UDAROWY 18V 1/2\" 1000 NM (BL; 4AH)",
     "drawings": [
       "drive-1JDZkybXOz07x6e_ABtGNAcCFJ6vp1S3V-YT-828066"
     ],
     "parts": [],
     "public": true,
     "hasPartsPdf": true,
-    "hasPartsList": false,
+    "hasPartsList": true,
     "source": "GOOGLE_DRIVE_FULL_MANIFEST",
-    "catalogStatus": "pdf-only",
+    "catalogStatus": "pdf-and-parts-list",
     "brandConfidence": "confirmed",
     "reviewStatus": "confirmed_or_hard_rule",
-    "brandReason": "zachowano markę z manifestu"
+    "brandReason": "zachowano markę z manifestu",
+    "deviceName": "KLUCZ UDAROWY 18V 1/2\" 1000 NM (BL; 4AH)",
+    "displayTitle": "YT-828066 — KLUCZ UDAROWY 18V 1/2\" 1000 NM (BL; 4AH)",
+    "headerSource": "pdf-extract-v85-drive",
+    "headerConfidence": "high"
   },
   {
     "deviceIndex": "YT-828067",
     "brand": "YATO",
-    "title": "YT-828067",
+    "title": "KLUCZ UDAROWY 18V 1/2\" 1000 NM(BL;2X4AH)",
     "drawings": [
       "drive-1qeTiT8BT8jdaWAZzpaW8H5U-dMI3srTw-YT-828067"
     ],
     "parts": [],
     "public": true,
     "hasPartsPdf": true,
-    "hasPartsList": false,
+    "hasPartsList": true,
     "source": "GOOGLE_DRIVE_FULL_MANIFEST",
-    "catalogStatus": "pdf-only",
+    "catalogStatus": "pdf-and-parts-list",
     "brandConfidence": "confirmed",
     "reviewStatus": "confirmed_or_hard_rule",
-    "brandReason": "zachowano markę z manifestu"
+    "brandReason": "zachowano markę z manifestu",
+    "deviceName": "KLUCZ UDAROWY 18V 1/2\" 1000 NM(BL;2X4AH)",
+    "displayTitle": "YT-828067 — KLUCZ UDAROWY 18V 1/2\" 1000 NM(BL;2X4AH)",
+    "headerSource": "pdf-extract-v85-drive",
+    "headerConfidence": "high"
   },
   {
     "deviceIndex": "YT-828068",
     "brand": "YATO",
-    "title": "YT-828068",
+    "title": "KLUCZ UDAROWY 18V 1/2\" 1000 NM (BL; BODY)",
     "drawings": [
       "drive-1SUWfQ_fsupP1B69O9FmI0EtCv3a4Ym8l-YT-828068"
     ],
     "parts": [],
     "public": true,
     "hasPartsPdf": true,
-    "hasPartsList": false,
+    "hasPartsList": true,
     "source": "GOOGLE_DRIVE_FULL_MANIFEST",
-    "catalogStatus": "pdf-only",
+    "catalogStatus": "pdf-and-parts-list",
     "brandConfidence": "confirmed",
     "reviewStatus": "confirmed_or_hard_rule",
-    "brandReason": "zachowano markę z manifestu"
+    "brandReason": "zachowano markę z manifestu",
+    "deviceName": "KLUCZ UDAROWY 18V 1/2\" 1000 NM (BL; BODY)",
+    "displayTitle": "YT-828068 — KLUCZ UDAROWY 18V 1/2\" 1000 NM (BL; BODY)",
+    "headerSource": "pdf-extract-v85-drive",
+    "headerConfidence": "high"
   },
   {
     "deviceIndex": "YT-828071",
@@ -24603,7 +24665,7 @@
     "parts": [],
     "public": true,
     "hasPartsPdf": true,
-    "hasPartsList": false,
+    "hasPartsList": true,
     "source": "GOOGLE_DRIVE_FULL_MANIFEST",
     "catalogStatus": "pdf-only",
     "deviceName": "YT-828118 YT-8281185",
@@ -24622,7 +24684,7 @@
     "parts": [],
     "public": true,
     "hasPartsPdf": true,
-    "hasPartsList": false,
+    "hasPartsList": true,
     "source": "GOOGLE_DRIVE_FULL_MANIFEST",
     "catalogStatus": "pdf-only",
     "deviceName": "YT-828118 YT-8281185",
@@ -24767,7 +24829,7 @@
     "parts": [],
     "public": true,
     "hasPartsPdf": true,
-    "hasPartsList": false,
+    "hasPartsList": true,
     "source": "GOOGLE_DRIVE_FULL_MANIFEST",
     "catalogStatus": "pdf-only",
     "deviceName": "YT-828135 YT-828136",
@@ -24786,7 +24848,7 @@
     "parts": [],
     "public": true,
     "hasPartsPdf": true,
-    "hasPartsList": false,
+    "hasPartsList": true,
     "source": "GOOGLE_DRIVE_FULL_MANIFEST",
     "catalogStatus": "pdf-only",
     "deviceName": "YT-828135 YT-828136",
@@ -24806,7 +24868,7 @@
     "parts": [],
     "public": true,
     "hasPartsPdf": true,
-    "hasPartsList": false,
+    "hasPartsList": true,
     "source": "GOOGLE_DRIVE_FULL_MANIFEST",
     "catalogStatus": "pdf-only",
     "deviceName": "YT-828137 YT-828138",
@@ -24826,7 +24888,7 @@
     "parts": [],
     "public": true,
     "hasPartsPdf": true,
-    "hasPartsList": false,
+    "hasPartsList": true,
     "source": "GOOGLE_DRIVE_FULL_MANIFEST",
     "catalogStatus": "pdf-only",
     "deviceName": "YT-828137 YT-828138",
@@ -25014,7 +25076,7 @@
     "parts": [],
     "public": true,
     "hasPartsPdf": true,
-    "hasPartsList": false,
+    "hasPartsList": true,
     "source": "GOOGLE_DRIVE_FULL_MANIFEST",
     "catalogStatus": "pdf-only",
     "deviceName": "YT-82824 YT-828296",
@@ -25202,7 +25264,7 @@
     "parts": [],
     "public": true,
     "hasPartsPdf": true,
-    "hasPartsList": false,
+    "hasPartsList": true,
     "source": "GOOGLE_DRIVE_FULL_MANIFEST",
     "catalogStatus": "pdf-only",
     "deviceName": "YT-828293 YT-828294 YT-828295 YT-828296",
@@ -25222,7 +25284,7 @@
     "parts": [],
     "public": true,
     "hasPartsPdf": true,
-    "hasPartsList": false,
+    "hasPartsList": true,
     "source": "GOOGLE_DRIVE_FULL_MANIFEST",
     "catalogStatus": "pdf-only",
     "deviceName": "YT-828293 YT-828294 YT-828295 YT-828296",
@@ -25242,7 +25304,7 @@
     "parts": [],
     "public": true,
     "hasPartsPdf": true,
-    "hasPartsList": false,
+    "hasPartsList": true,
     "source": "GOOGLE_DRIVE_FULL_MANIFEST",
     "catalogStatus": "pdf-only",
     "deviceName": "YT-828293 YT-828294 YT-828295 YT-828296",
@@ -25263,7 +25325,7 @@
     "parts": [],
     "public": true,
     "hasPartsPdf": true,
-    "hasPartsList": false,
+    "hasPartsList": true,
     "source": "GOOGLE_DRIVE_FULL_MANIFEST",
     "catalogStatus": "pdf-only",
     "deviceName": "YT-828293 YT-828294 YT-828295 YT-828296",
@@ -26082,9 +26144,9 @@
     "parts": [],
     "public": true,
     "hasPartsPdf": true,
-    "hasPartsList": false,
+    "hasPartsList": true,
     "source": "GOOGLE_DRIVE_FULL_MANIFEST",
-    "catalogStatus": "pdf-only",
+    "catalogStatus": "pdf-and-parts-list",
     "brandConfidence": "confirmed",
     "reviewStatus": "confirmed_or_hard_rule",
     "brandReason": "zachowano markę z manifestu",
@@ -28897,19 +28959,23 @@
   {
     "deviceIndex": "YT-852370",
     "brand": "YATO",
-    "title": "YT-852370",
+    "title": "ROZDRABNIACZ ELEKTRYCZNY 2500W",
     "drawings": [
       "drive-157GQvBuatJURFLYJOIpPEq9S26TtX1up-YT-852370"
     ],
     "parts": [],
     "public": true,
     "hasPartsPdf": true,
-    "hasPartsList": false,
+    "hasPartsList": true,
     "source": "GOOGLE_DRIVE_FULL_MANIFEST",
-    "catalogStatus": "pdf-only",
+    "catalogStatus": "pdf-and-parts-list",
     "brandConfidence": "confirmed",
     "reviewStatus": "confirmed_or_hard_rule",
-    "brandReason": "zachowano markę z manifestu"
+    "brandReason": "zachowano markę z manifestu",
+    "deviceName": "ROZDRABNIACZ ELEKTRYCZNY 2500W",
+    "displayTitle": "YT-852370 — ROZDRABNIACZ ELEKTRYCZNY 2500W",
+    "headerSource": "pdf-extract-v85-drive",
+    "headerConfidence": "high"
   },
   {
     "deviceIndex": "YT-852371",

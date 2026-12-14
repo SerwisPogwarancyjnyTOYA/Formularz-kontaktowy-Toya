@@ -69,17 +69,25 @@ def header_map(cells):
 
 HEAD_KEYS = [
     ("sapun", re.compile(r"^(NR )?SAP ?UN\.?$", re.I)),
-    ("sap", re.compile(r"^(NR )?SAP$|^INDEKS$|^INDEX$", re.I)),
-    ("pos", re.compile(r"^(NO|LP|POZ|POS)\.?$", re.I)),
+    ("sap", re.compile(r"^(NR )?SAP$|^IN[DS]EKS$|^INDEX$|^ITEM NO\.?$|^KOD$", re.I)),
+    ("pos", re.compile(r"^(NO|LP|POZ|POS|NR)\.?$", re.I)),
     ("en", re.compile(r"^(PART NAME|NAME|IN ENGLISH|DESCRIPTION|ENGLISH)$", re.I)),
     ("pl", re.compile(r"^(NAZWA|OPIS|NAZWA CZĘŚCI)$", re.I)),
 ]
-# indeks pamiętany między stronami: tabela ciągnie się na kolejnej stronie bez nagłówka
-_last_cols = {}
+POS_SAP = re.compile(r"^(\d{1,3}[A-Z]?(?:[-,]\d{1,3})*)\s+([A-Z]{1,3}-?[0-9][0-9A-Z\-./]{3,})$")
+# kolumny pamiętane między stronami: tabela ciągnie się na kolejnej stronie bez nagłówka
+_last_cols = None
+
+
+def head_key(t):
+    for key, rx in HEAD_KEYS:
+        if rx.match(t):
+            return key
+    return None
 
 
 def layout_rows(page):
-    """Tabela bez linii siatki: kolumny z położenia nagłówków, wiersze od indeksu SAP."""
+    """Tabela bez linii siatki: wiersze od indeksu SAP, kolumny nazw z grupowania położeń tekstu."""
     global _last_cols
     lines = []
     for b in page.get_text("dict")["blocks"]:
@@ -87,62 +95,89 @@ def layout_rows(page):
             t = clean("".join(sp["text"] for sp in l["spans"]))
             if t:
                 x0, y0, x1, y1 = l["bbox"]
-                lines.append((t, (x0 + x1) / 2, x0, y0, y1))
-    cols = {}
-    for t, cx, x0, y0, y1 in lines:
-        for key, rx in HEAD_KEYS:
-            if rx.match(t) and key not in cols:
-                cols[key] = (x0, y0)
-                break
-    if "sap" in cols and ("pl" in cols or "en" in cols):
-        head_y = max(v[1] for v in cols.values())
-        cols = {k: v[0] for k, v in cols.items()}
-        _last_cols = cols
+                lines.append([t, x0, y0, None])
+    sap_head = next((l for l in lines if head_key(l[0]) == "sap"), None)
+    if sap_head:
+        hy = sap_head[2]
+        header = sorted([l for l in lines if abs(l[2] - hy) < 3], key=lambda l: l[1])
+        keys = [head_key(l[0]) or "other" for l in header]
+        sap_i = keys.index("sap")
+        right = [k for k in keys[sap_i + 1:] if k != "sapun"]
+        if not any(k in ("en", "pl") for k in right):
+            return []
+        _last_cols = right
+        body = [l for l in lines if l[2] > hy + 2]
     elif _last_cols and page.number > 0:
-        cols, head_y = _last_cols, -1
+        right = _last_cols
+        body = lines
     else:
         return []
-    body = [l for l in lines if l[3] > head_y + 2]
-    anchors = sorted([l for l in body if SAP_RX.match(l[0].replace(" ", "")) and not ZUN_RX.match(l[0].replace(" ", ""))], key=lambda l: l[3])
-    if not anchors:
+    # „1 ZY075601” w jednej linii: rozdziel pozycję i indeks
+    for l in body:
+        m = POS_SAP.match(l[0])
+        if m:
+            l[3] = m.group(1)
+            l[0] = m.group(2)
+    cand = [l for l in body if SAP_RX.match(l[0].replace(" ", "")) and not ZUN_RX.match(l[0].replace(" ", ""))]
+    if not cand:
         return []
-    sap_x = min(a[2] for a in anchors)
-    sap_right = max(a[2] + 10 for a in anchors)
-    names = [k for k, _ in sorted(((k, v) for k, v in cols.items() if k in ("en", "pl")), key=lambda kv: kv[1])]
-    # kolumny nazw: grupowanie x0 tekstów na prawo od indeksu, podział w największych przerwach
-    cnt = collections.Counter(round(l[2]) for l in body if l[2] > sap_right and not ZUN_RX.match(l[0].replace(" ", "")))
+    mode = collections.Counter(round(l[1] / 4) for l in cand).most_common(1)[0][0] * 4
+    anchors = sorted([l for l in cand if abs(l[1] - mode) <= 12], key=lambda l: l[2])
+    sap_x = min(a[1] for a in anchors)
+    sap_right = max(a[1] for a in anchors) + 10
+    aset = {id(a) for a in anchors}
+    rest = [l for l in body if id(l) not in aset and l[1] > sap_right and not ZUN_RX.match(l[0].replace(" ", ""))]
+    # kolumna kodów fabrycznych bez nagłówka (np. R21020018, DT8181-830102): pomijamy
+    code_rx = re.compile(r"^(?=.*\d)[A-Z0-9][A-Z0-9\-./]{5,}$")
+    buckets = collections.defaultdict(list)
+    for l in rest:
+        buckets[round(l[1] / 8)].append(bool(code_rx.match(l[0])))
+    code_b = {b for b, v in buckets.items() if len(v) >= 3 and sum(v) / len(v) > 0.7}
+    skip = {id(l) for l in rest if round(l[1] / 8) in code_b}
+    rest = [l for l in rest if id(l) not in skip]
+    cnt = collections.Counter(round(l[1]) for l in rest)
     need = 2 if len(anchors) >= 4 else 1
     xs = sorted(x for x, c in cnt.items() if c >= need) or sorted(cnt)
+    k = len(right)
     cuts = []
-    if len(names) > 1 and len(xs) > 1:
-        gaps = sorted(((xs[n + 1] - xs[n], n) for n in range(len(xs) - 1)), reverse=True)[: len(names) - 1]
+    if k > 1 and len(xs) > 1:
+        gaps = sorted(((xs[n + 1] - xs[n], n) for n in range(len(xs) - 1)), reverse=True)[: k - 1]
         cuts = sorted(xs[n + 1] for _, n in gaps)
-    def name_col(x0):
-        k = sum(1 for c in cuts if x0 >= c - 3)
-        return names[min(k, len(names) - 1)]
+    def col(x0):
+        return right[min(sum(1 for c in cuts if x0 >= c - 3), k - 1)]
     rows = []
     for i, a in enumerate(anchors):
-        top = a[3] - 3
-        bottom = anchors[i + 1][3] - 3 if i + 1 < len(anchors) else 1e9
-        cell = {"pos": [], "sapun": [], "en": [], "pl": []}
-        for t, cx, x0, y0, y1 in body:
-            if not (top <= y0 < bottom) or (t, y0) == (a[0], a[3]):
+        top = a[2] - 3
+        bottom = anchors[i + 1][2] - 3 if i + 1 < len(anchors) else 1e9
+        cell = {"pos": [a[3]] if a[3] else [], "sapun": [], "en": [], "pl": [], "other": []}
+        for l in body:
+            t, x0, y0 = l[0], l[1], l[2]
+            if id(l) in aset or id(l) in skip or not (top <= y0 < bottom):
                 continue
             if ZUN_RX.match(t.replace(" ", "")):
                 cell["sapun"].append(t)
-            elif x0 < sap_x - 2:
+            elif x0 < sap_x - 2 and not a[3]:
                 cell["pos"].append(t)
-            elif x0 > sap_right and names:
-                cell[name_col(x0)].append(t)
+            elif x0 > sap_right:
+                cell[col(x0)].append(t)
         rows.append({"position": " ".join(cell["pos"]), "partIndex": a[0].replace(" ", ""),
                      "sapUn": "".join(cell["sapun"]).replace(" ", ""),
-                     "nameEn": clean(" ".join(cell["en"])), "namePl": clean(" ".join(cell["pl"]))})
+                     "nameEn": clean(" ".join(cell["en"])), "namePl": clean(" ".join(cell["pl"])),
+                     "_other": clean(" ".join(cell["other"]))})
+    # kolumna z polskimi nazwami pod złym nagłówkiem (np. „MATERIAL”)
+    if rows and "pl" not in right:
+        oth = [r["_other"] for r in rows if r["_other"]]
+        if len(oth) >= len(rows) * 0.5 and sum(bool(re.search("[ĄĆĘŁŃÓŚŹŻ]", o)) for o in oth) >= len(oth) * 0.2:
+            for r in rows:
+                r["namePl"] = r["_other"]
+    for r in rows:
+        r.pop("_other", None)
     return rows
 
 
 def extract_pdf(path):
     global _last_cols
-    _last_cols = {}
+    _last_cols = None
     doc = pymupdf.open(path)
     title = ""
     first = doc[0].get_text() if len(doc) else ""

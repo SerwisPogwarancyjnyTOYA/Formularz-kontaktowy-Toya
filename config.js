@@ -1,7 +1,7 @@
 window.PGW_CONFIG = {
   supportedLanguages: ['pl','en'],
   defaultLanguage: 'pl',
-  version: '20261214-v85-listy-czesci-z-pdf',
+  version: '20261214-v86-uzupelnienia-list-czesci',
   appName: 'Formularz zapytania o części',
   recipientEmail: 'serwispogwarancyjnytoya@gmail.com',
   // Adres /exec wdrożonego Google Apps Script (scripts/pgw-wysylka-formularza.gs).
@@ -27,7 +27,7 @@ window.PGW_CONFIG = {
     devices: ['data/devices.json'],
     drawings: ['data/drawings.json'],
     parts: ['data/parts.json'],
-    driveMap: ['data/drive-drawings-map.full.json', 'data/drive-drawings-map.converted.json', 'data/drive-drawings-map.json'],
+    driveMap: ['data/drive-drawings-map.full.json', 'data/drive-drawings-map.converted.json'],
     pdfDeviceOverrides: ['data/pdf-device-overrides.json'],
     pdfQualityReport: ['data/pdf-quality-report.json'],
     pdfOrphans: ['data/pdf-orphans.json'],
