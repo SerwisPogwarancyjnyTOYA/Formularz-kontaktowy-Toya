@@ -1,7 +1,7 @@
 window.PGW_CONFIG = {
   supportedLanguages: ['pl','en'],
   defaultLanguage: 'pl',
-  version: '20261214-v84-naprawy-wysylka-maili',
+  version: '20261214-v85-listy-czesci-z-pdf',
   appName: 'Formularz zapytania o części',
   recipientEmail: 'serwispogwarancyjnytoya@gmail.com',
   // Adres /exec wdrożonego Google Apps Script (scripts/pgw-wysylka-formularza.gs).

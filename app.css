@@ -280,3 +280,14 @@ html[data-theme="dark"] .assembly-notice{background:rgba(251,146,60,.10);color:#
 @media (max-width:720px){.top-actions{justify-content:flex-start}.language-select{width:100%;justify-content:space-between}.language-select select{min-width:150px}}
 /* v084: wysyłka zapytania (mail-send.js) */
 .send-card{display:grid;gap:12px;border:1px solid var(--line,#e4e7ec);border-radius:18px;padding:14px;margin-bottom:14px;background:var(--surface-2,transparent)}.send-card[hidden]{display:none}.send-card .check{display:flex;gap:10px;align-items:flex-start;font-size:13px;line-height:1.4;font-weight:600}.send-card .check input{margin-top:3px;flex:none}.send-button{justify-self:start;font-size:16px;padding:12px 22px}.send-button:disabled{opacity:.55;cursor:not-allowed}.hp-field{position:absolute!important;left:-9999px!important;width:1px;height:1px;opacity:0}.send-status{min-height:22px;font-weight:800}.send-status.ok{color:var(--green,#067647)}.send-status.error{color:#d92d20}.send-status.busy{color:var(--muted,#667085)}
+/* v85: czytelna lista kontrolna kroku 4 i postęp bez „błędnej” czerwieni */
+.final-checklist .check-row{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:8px 2px;border-top:1px solid var(--line,#edf0f4);font-size:14px}
+.final-checklist .check-row:first-child{border-top:0}
+.final-checklist .check-row span{color:var(--muted,#667085);font-weight:700}
+.final-checklist .check-row strong{text-align:right;overflow-wrap:anywhere}
+.final-checklist .check-row.ok strong{color:var(--green,#067647)}
+.final-checklist .check-row.warn strong{color:#b45309}
+.final-checklist .check-row.ok span::before{content:"✓ ";color:var(--green,#067647)}
+.final-checklist .check-row.warn span::before{content:"! ";color:#b45309}
+.progress-card li.active{color:inherit;text-decoration:underline;text-underline-offset:3px}
+.progress-card li.done,.progress-card li.done.active{color:var(--green);font-weight:800}

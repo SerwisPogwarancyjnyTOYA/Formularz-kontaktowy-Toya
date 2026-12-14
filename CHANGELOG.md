@@ -1,3 +1,12 @@
+## 20261214-v85-listy-czesci-z-pdf
+- Listy części dla prawie całego katalogu: 1374 z 1411 urządzeń ma teraz listę części (wcześniej 57). Dodano 66 848 pozycji wyciągniętych z tabel w rysunkach PDF z Google Drive (`data/parts-pdf-v85.json`, zwarty format, ok. 0,7 MB po kompresji).
+- Prawdziwe nazwy urządzeń ze stron tytułowych PDF (np. „79106 — SZLIFIERKA KĄTOWA 710W 115MM” zamiast samego indeksu), w tym marka z dopisku /LUND/, /STHOR/ itd., gdy wcześniej była „INNE”.
+- Raport jakości z listą PDF-ów do ręcznego sprawdzenia: `reports/pdf-parts-v85.md`.
+- Skrypty do powtórzenia: `scripts/pgw-extract-parts-from-pdfs.py` (pobiera i czyta PDF-y) i `scripts/pgw-merge-pdf-parts.py` (wpina wynik do danych).
+- Krok 4: lista kontrolna ma czytelne wiersze (etykieta po lewej, wartość po prawej, znacznik ✓ lub !). Postęp nie świeci już na czerwono przy kroku, który jest wykonany.
+- Ikony aplikacji (PWA, favicon, ikona na ekran telefonu): `assets/icons/`, generator `scripts/pgw-make-icons.py`.
+
+
 ## 20261214-v84-naprawy-wysylka-maili
 - Naprawiono błąd blokujący: kliknięcie „Wybierz” przy urządzeniu nic nie robiło (funkcja `drawingSelectionScore` była poza modułem, `state is not defined`). Strona na żywo ma ten błąd.
 - Naprawiono filtr marek: przyciski pokazywały liczbę zamiast marki i „0 urządzeń”.

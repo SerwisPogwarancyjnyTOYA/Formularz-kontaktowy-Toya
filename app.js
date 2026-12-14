@@ -45,6 +45,7 @@
       state.partAssemblies = await loadFirst(urls.partAssemblies || ['data/part-assemblies.json'], {});
       state.drawings = await loadFirst(urls.drawings || ['data/drawings.json'], []);
       state.parts = await loadFirst(urls.parts || ['data/parts.json'], []);
+      state.parts = arr(state.parts).concat(expandPdfParts(await loadFirst(urls.partsPdf || ['data/parts-pdf-v85.json'], {}), state.parts));
       state.driveMap = await loadAll(urls.driveMap || ['data/drive-drawings-map.full.json', 'data/drive-drawings-map.converted.json', 'data/drive-drawings-map.json'], [], 'driveMap');
       state.brandOverrides = await loadFirst(urls.brandOverrides || ['data/brand-resolution-overrides.json'], {});
       state.pdfHeaderOverrides = await loadFirst(urls.pdfHeaderOverrides || ['data/pdf-header-overrides.json'], {});
@@ -84,6 +85,20 @@
       setStatus('Nie udało się załadować danych', 'warn');
       els.deviceResults.innerHTML = `<div class="device-card"><div><h3>Błąd ładowania katalogu</h3><p>${escapeHtml(error.message || error)}</p></div></div>`;
     }
+  }
+
+  // v85: zwarte listy części wyciągnięte z rysunków PDF (scripts/pgw-merge-pdf-parts.py)
+  function expandPdfParts(compact, existing) {
+    if (!compact || typeof compact !== 'object' || Array.isArray(compact)) return [];
+    const taken = new Set(arr(existing).map(p => String(p.drawingId)));
+    const out = [];
+    for (const [drawingId, g] of Object.entries(compact)) {
+      if (!g || taken.has(drawingId)) continue;
+      for (const [position, partIndex, namePl, nameEn, zun] of arr(g.r)) {
+        out.push({ id: `${partIndex}|${drawingId}|${position}`, deviceIndex: g.d, position, partIndex, zun: zun || '', namePl, nameEn, drawingId, drawingPath: '', drawingTitle: g.t || '', source: 'pdf-extract-v85-drive' });
+      }
+    }
+    return out;
   }
 
   async function loadFirst(urls, fallback, label='') {
