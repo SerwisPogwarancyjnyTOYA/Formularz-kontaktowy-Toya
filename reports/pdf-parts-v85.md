@@ -3,10 +3,10 @@
 Źródło: rysunki PDF z Google Drive (warstwa tekstowa, tabela „NO./LP | NR SAP | NAME | NAZWA”).
 
 - przejrzane PDF-y: 1357
-- rysunki z nową listą części: 1344
-- nowe pozycje części: 68323
-- urządzenia z listą części łącznie: 1400 z 1411
-- urządzenia z poprawioną nazwą: 2
+- rysunki z nową listą części: 1349
+- nowe pozycje części: 68867
+- urządzenia z listą części łącznie: 1411 z 1411
+- urządzenia z poprawioną nazwą: 0
 - urządzenia nadal z nazwą ogólną: 20
 - tytuł PDF z literówką w indeksie (nazwa wzięta z pliku urządzenia): 11
 
@@ -16,17 +16,12 @@
 |---|---|---|
 | YG-05330 | Czesci_zamienne_YG-05330.pdf | tylko 0 poprawnych wierszy |
 | YG-07001 | Czesci_zamienne_YG-07001.pdf | no_table |
-| YG-09226 | Czesci_zamienne_YG-09226.pdf | tylko 1 poprawnych wierszy |
-| YG-09227 | Czesci_zamienne_YG-09227.pdf | tylko 1 poprawnych wierszy |
 | YG-09230 | Czesci_zamienne_YG-09230.pdf | no_table |
 | YG-09230 | Czesci_zamienne_YG-09230__SCALONE.pdf | no_table |
 | YG-09231 | Czesci_zamienne_YG-09231.pdf | no_table |
 | YG-09233 | Czesci_zamienne_YG-09233.pdf | no_table |
 | YG-09249 | Czesci_zamienne_YG-09249.pdf | no_table |
 | YG-09250 | Czesci_zamienne_YG-09250.pdf | no_table |
-| YT-3609 | Czesci_zamienne_YT-3609.pdf | no_table |
-| YT-82175 | Czesci_zamienne_YT-82175.pdf | no_table |
-| YT-82273 | Czesci_zamienne_YT-82273.pdf | no_table |
 
 ## Literówka w indeksie w tytule PDF (nazwa wzięta, bo plik jest nazwany indeksem urządzenia)
 
