@@ -78,7 +78,7 @@
       renderExamples();
       renderContext();
       restoreDraft();
-      renderDeviceResults('');
+      renderDeviceResults(els.deviceSearch.value);
       setStatus('Gotowe', 'ok');
     } catch (error) {
       console.error(error);
