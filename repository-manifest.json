@@ -311,8 +311,8 @@
     },
     {
       "path": "scripts/pgw-refresh-pdf-manifest.gs",
-      "bytes": 17595,
-      "sha256": "05b712aa899ee647a487fa103f2639d87d8b8dfb4d6c6a412055429063830cf4"
+      "bytes": 17537,
+      "sha256": "dd9eaadcf6d52746e008bb204c21e0781b58aff49ef11d363cf6d316dcbd569b"
     },
     {
       "path": "scripts/pgw-repo-selfcheck.mjs",
