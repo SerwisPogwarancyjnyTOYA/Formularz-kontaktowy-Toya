@@ -11,7 +11,6 @@
 const PGW_PDF_QA_V72 = {
   sourceFolderIds: [
     '1wYvMsfwtz8jPvAaKW4W13au77lUAu3Gu', // Rysunki wybuchowe
-    '1OQbwZZnV3VdJOkkqi1qtXNUiuBx5BycF', // PGW - Rysunki
     '1Ca8zKCBnArP4DfQGFazS0dXfHb0H902u'  // 02_RYSUNKI_ZLOZENIOWE_BAZA
   ],
   repoDataFolderId: '1xOV2c7bj5E5W0rH9TwVtwme5m4eX8nnq',
